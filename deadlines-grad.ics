@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:gp-columbia-sps-cuny-fellowship-2027-01-07@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Columbia SPS CUNY Fellowship
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cuny-pipeline-program-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: CUNY Pipeline Program (priority)
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nyc-ladders-leaders-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: NYC Ladders for Leaders (estimated)
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-summer-youth-employment-program-2027-03-12@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: SYEP summer jobs (estimated)
@@ -127,7 +127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-manhattan-institute-collegiate-associates-2027-04-15@qc-polisci-path
  ways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: Manhattan Institute associates (summer)
@@ -155,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-roosevelt-institute-emerging-fellowship-2027-05-16@qc-polisci-pathwa
  ys
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Deadline: Roosevelt Institute Emerging Fellowship
@@ -185,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apsa-ralph-bunche-summer-2027-01-24@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Deadline: Ralph Bunche Summer Institute
@@ -215,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-mit-msrp-pathways-political-2027-01-19@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: MIT MSRP / Pathways
@@ -245,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-leadership-alliance-sr-eip-2027-02-03@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Deadline: Leadership Alliance SR-EIP
@@ -275,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-big-ten-academic-alliance-2027-02-10@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Big Ten SROP
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-harvard-sroh-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Harvard SROH
@@ -331,7 +331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-yale-surf-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Yale SURF
@@ -358,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-michigan-rackham-srop-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Michigan (Rackham) SROP
@@ -384,7 +384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cbcf-congressional-internship-2026-11-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Deadline: CBCF congressional internship
@@ -411,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-chci-congressional-internship-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: CHCI congressional internship
@@ -438,7 +438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apaics-congressional-internship-2026-12-18@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: APAICS congressional internship
@@ -463,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-truman-scholarship-2027-02-02@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Truman Scholarship
@@ -490,7 +490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-princeton-prospective-phd-preview-2027-03-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Princeton PhD Preview (P3)
@@ -519,7 +519,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-yale-emerging-scholars-initiative-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Yale Emerging Scholars Initiative
@@ -546,7 +546,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-stanford-king-center-predoc-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Stanford King Center Predoc
@@ -574,7 +574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-coro-fellows-program-public-2027-01-12@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Coro Fellows Program
@@ -599,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nyc-urban-fellows-2027-01-11@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: NYC Urban Fellows
@@ -627,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-stanford-gsb-research-fellows-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Stanford GSB Research Fellows
@@ -655,7 +655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-belle-zeller-scholarship-2027-02-26@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Belle Zeller Scholarship
@@ -684,7 +684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-gilman-scholarship-2027-02-25@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Deadline: Gilman Scholarship
@@ -713,7 +713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-boren-scholarship-2027-01-27@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: Boren Scholarship
@@ -742,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-rangel-summer-enrichment-2027-02-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Deadline: Charles B. Rangel International Affairs Summer Enrichment
@@ -776,7 +776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-fulbright-uk-summer-institutes-2027-02-02@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Fulbright UK Summer Institutes
@@ -806,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-huntington-public-service-award-2027-02-09@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: Huntington Public Service Award
@@ -833,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-james-madison-fellowship-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: James Madison Fellowship
@@ -862,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-thedream-us-scholarship-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: TheDream.US National Scholarship
@@ -893,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apia-scholars-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: APIA Scholars
@@ -921,7 +921,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-partnership-public-service-internship-2027-03-07@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Deadline: Partnership for Public Service (spring)
@@ -950,7 +950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-teach-for-america-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Teach For America
@@ -979,7 +979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-emerson-hunger-fellowship-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Bill Emerson National Hunger Fellowship
@@ -1008,7 +1008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-aaja-voices-2026-12-16@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: AAJA VOICES
@@ -1035,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nabj-student-multimedia-2027-01-25@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: NABJ student project
@@ -1061,7 +1061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cia-do-internship-2027-01-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Deadline: CIA freshman internship
@@ -1090,7 +1090,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-white-house-internship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: White House internship (summer)
@@ -1119,7 +1119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-supreme-court-internship-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Supreme Court internship
@@ -1149,7 +1149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nys-comptroller-future-forward-2027-02-19@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: NYS Comptroller academy
@@ -1178,7 +1178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cair-national-internships-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: CAIR internships (spring)
@@ -1207,7 +1207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-mpac-cldp-2026-12-29@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: MPAC Hill program (estimated)
@@ -1237,7 +1237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-muslim-public-service-network-2027-04-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Deadline: Muslim Public Service Network
@@ -1266,7 +1266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-arab-american-leadership-program-2026-12-13@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: Arab American Leadership Program
@@ -1296,7 +1296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-politico-journalism-institute-2027-01-05@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: POLITICO Journalism Institute
@@ -1328,7 +1328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-doj-civil-rights-internships-2027-06-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Deadline: Justice Department Civil Rights Division internships
@@ -1359,7 +1359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-udall-scholarship-2027-03-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Deadline: Udall Scholarship
@@ -1390,7 +1390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-carnegie-junior-fellows-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Carnegie Junior Fellows
@@ -1421,7 +1421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-chci-public-policy-fellowship-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: CHCI Public Policy Fellowship
@@ -1451,7 +1451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apaics-congressional-fellowship-2026-12-18@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: APAICS Congressional Fellowship
@@ -1480,7 +1480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hearst-newspapers-fellowship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Hearst Newspapers Fellowship
@@ -1508,7 +1508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-report-for-america-2027-02-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Report for America
@@ -1537,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-ida-stpi-science-policy-fellowship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: IDA science policy fellowship
@@ -1567,7 +1567,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-ajc-goldman-fellowship-2027-01-12@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: AJC Goldman Fellowship
@@ -1596,7 +1596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-victory-congressional-internship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Victory Congressional Internship
@@ -1624,38 +1624,8 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gp-yenching-academy-2026-11-29@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Deadline: Yenching Academy
-DESCRIPTION:A fully funded master's in China Studies at Peking University: 
- a funded two years abroad for future leaders in any field. QC students app
- ly directly\; no nomination.\nWhere and when: Beijing\, China · 2-year ma
- ster's\nWho: Seniors graduating by August 2027 and graduates in any field\
- , who aren't Chinese citizens. English test unless you're a native speaker
- \nFunding: Tuition\, housing\, a monthly stipend\, round-trip travel\, ins
- urance and field research costs\nOpens: Open now\n\nDetails: https://malja
- hmi.github.io/qc-polisci-pathways/programs.html#gp-yenching-academy\nOffic
- ial website: https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm\nAlways con
- firm the date on the official website.
-URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-yenchin
- g-academy
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Yenching Academy is due in two weeks
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Yenching Academy is due in two days
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gp-tapif-france-2027-02-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: TAPIF teaching in France
@@ -1683,7 +1653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-blakemore-freeman-fellowships-2026-12-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Blakemore language fellowship
@@ -1712,7 +1682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-boren-fellowship-2027-01-20@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Boren Fellowship
@@ -1742,7 +1712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-fulbright-austria-teaching-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Fulbright Austria teaching
@@ -1772,7 +1742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hudson-political-studies-2027-03-16@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Deadline: Hudson Political Studies
@@ -1806,7 +1776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hoover-summer-policy-boot-camp-2027-03-09@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Deadline: Hoover Policy Boot Camp
@@ -1837,7 +1807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hacu-national-internship-program-2027-03-06@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Deadline: HACU federal internships
@@ -1869,7 +1839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-institute-responsible-citizenship-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Institute for Responsible Citizenship
@@ -1900,7 +1870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-udall-native-american-congressional-internship-2027-01-15@qc-polisci
  -pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Udall Native American internship
@@ -1931,7 +1901,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-national-journalism-center-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: National Journalism Center
@@ -1961,7 +1931,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-jesuit-volunteer-corps-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Jesuit Volunteer Corps
@@ -1991,7 +1961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-fox-news-media-internship-2027-01-10@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: FOX News Media
@@ -2022,7 +1992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-irt-andover-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: IRT
@@ -2055,7 +2025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-arab-center-dc-internship-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Arab Center DC internships
@@ -2085,7 +2055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-ncuscr-internship-2027-03-09@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Deadline: U.S.-China Relations internships
@@ -2114,7 +2084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-foreign-service-officer-test-2027-01-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Deadline: Foreign Service Officer Test
@@ -2146,7 +2116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-clarke-ds-fellowship-2026-11-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Deadline: Clarke Diplomatic Security Fellowship
@@ -2179,7 +2149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-un-young-professionals-programme-2026-11-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Deadline: UN Young Professionals
@@ -2207,7 +2177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-imf-research-analyst-program-2026-12-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: IMF Research Analyst Program
@@ -2235,7 +2205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nmun-new-york-2027-03-21@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Event: National Model United Nations\, New York
@@ -2263,7 +2233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-harvard-national-model-un-2027-02-10@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Deadline: Harvard National Model United Nations
@@ -2293,7 +2263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-ppia-explorers-conference-2027-01-08@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Event: PPIA Explorers Conference
@@ -2318,7 +2288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-fpa-public-lectures-2026-12-03@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Event: Foreign Policy Association public lectures
@@ -2341,7 +2311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-wfpg-mentoring-2026-12-02@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Event: Women's Foreign Policy Group mentoring and career panels
@@ -2365,7 +2335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-bridging-scholarship-2027-03-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Bridging Scholarships for Study Abroad in Japan
@@ -2395,7 +2365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-watanabe-scholarship-2027-02-19@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: Toshizo Watanabe Study Abroad Scholarship
@@ -2424,7 +2394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-banyan-impact-fellowship-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Banyan Impact Fellowship
@@ -2453,7 +2423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hansen-leadership-institute-2027-03-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Hansen Leadership Institute
@@ -2481,42 +2451,8 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gp-dnc-internship-2026-11-27@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Deadline: Democratic National Committee (DNC) internships
-DESCRIPTION:Part-time internships in DNC departments like social media\, te
- chnology\, legal\, and civic engagement and voter protection.\nWhere and w
- hen: Washington\, D.C.\, in person\, hybrid or remote · about 20 hours a 
- week\nWho: 18 or older and in the U.S.: current undergraduate or graduate 
- students (after one full term)\, graduates from the past two years\, or re
- cent veterans. Interns are expected to be registered Democrats\nPay: $3\,7
- 00 for the term\; no housing or commuting help\nHow to apply: Apply to eac
- h role on the DNC job board with a résumé\, cover letter and references\
- ; you can list up to three departments\nOpens: Open now\n\nDetails: https:
- //maljahmi.github.io/qc-polisci-pathways/programs.html#gp-dnc-internship\n
- Official website: https://democrats.org/internships/\nAlways confirm the d
- ate on the official website.
-URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-dnc-int
- ernship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Democratic National Committee (DNC) internships is due in two w
- eeks
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Democratic National Committee (DNC) internships is due in two d
- ays
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gp-leadership-institute-internship-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Leadership Institute internships
@@ -2547,7 +2483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-bipartisan-policy-center-internship-2027-03-08@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Deadline: Bipartisan Policy Center internships (estimated)
@@ -2581,7 +2517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-lwvnyc-internship-2027-04-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: League of Women Voters of the City of New York internship
@@ -2613,7 +2549,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-mpsa-undergraduate-posters-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Midwest Political Science Association conference\, underg
@@ -2644,7 +2580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-ncur-2026-12-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Deadline: National Conference on Undergraduate Research
@@ -2673,7 +2609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-marxe-graduate-open-houses-2026-12-02@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Event: Baruch Marxe School graduate open houses
@@ -2700,7 +2636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-dcas-civil-service-101-2026-12-08@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Event: NYC Civil Service 101 information session
@@ -2723,7 +2659,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-roosevelt-house-public-programs-2026-12-09@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Event: Roosevelt House Public Policy Institute talks
@@ -2746,7 +2682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-gc-public-programs-2026-12-02@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Event: CUNY Graduate Center public programs
@@ -2769,7 +2705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-slu-union-semester-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Union Semester (estimated)
@@ -2800,7 +2736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-slu-community-semester-2026-12-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Deadline: Community Semester (estimated)
@@ -2831,7 +2767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-qc-public-health-4plus1-2027-01-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Public Health 4+1 (estimated)
@@ -2863,7 +2799,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cuny-peer-leaders-2027-06-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline: CUNY Peer Leaders (estimated)
@@ -2891,7 +2827,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-suffolk-legislature-page-program-2027-05-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Deadline: Suffolk County Legislature Page Program (estimated)
@@ -2920,7 +2856,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-westchester-county-executive-fellowship-2027-04-25@qc-polisci-pathwa
  ys
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Deadline: Westchester County Executive Volunteer Fellow Program (es
@@ -2952,7 +2888,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-oyster-bay-summer-internship-2027-03-23@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Deadline: Town of Oyster Bay summer internships (estimated)
@@ -2979,7 +2915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-excelsior-service-fellowship-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: New York State Excelsior Service Fellowship (estimated)
@@ -3010,7 +2946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-stimson-south-asia-junior-fellowship-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Stimson Center South Asia Junior Fellowship (estimated)
@@ -3040,7 +2976,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-stimson-foreign-policy-futures-2027-07-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Deadline: Stimson Center Foreign Policy Futures (estimated)
@@ -3070,7 +3006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-cns-summer-undergraduate-internship-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: James Martin Center for Nonproliferation Studies summer u
@@ -3104,7 +3040,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nti-summer-internship-2027-02-08@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Deadline: Nuclear Threat Initiative summer internships (estimated)
@@ -3134,7 +3070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-jpal-research-associate-2027-01-13@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: J-PAL Research Associate positions
@@ -3166,7 +3102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-doha-institute-tamim-scholarship-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Doha Institute for Graduate Studies master's programs
@@ -3202,7 +3138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-zero-hunger-internship-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Zero Hunger Internship
@@ -3233,7 +3169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-uw-evans-nextgen-summer-policy-academy-2026-12-15@qc-polisci-pathway
  s
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: NextGen Policy Academy
@@ -3267,7 +3203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-salam-arabic-oman-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: SALAM Arabic in Oman
@@ -3301,7 +3237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-heritage-young-leaders-program-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Heritage Young Leaders
@@ -3334,7 +3270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-koch-internship-program-2027-03-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: Koch Internship (estimated)
@@ -3369,7 +3305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-lutheran-volunteer-corps-2027-06-30@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline: Lutheran Volunteer Corps (estimated)
@@ -3405,7 +3341,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-federal-reserve-board-research-assistant-2027-10-15@qc-polisci-pathw
  ays
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Deadline: Federal Reserve Board RA (estimated)
@@ -3439,7 +3375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-abf-summer-undergraduate-research-2027-01-14@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: American Bar Foundation SURF
@@ -3474,7 +3410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-carter-center-internships-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Carter Center internships
@@ -3506,7 +3442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-aea-summer-program-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: AEA Summer Program (economics)
@@ -3541,7 +3477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nbcuniversal-summer-internship-2026-12-04@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Deadline: NBCUniversal (NBC News) internships
@@ -3575,7 +3511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-elie-wiesel-prize-in-ethics-2027-01-20@qc-polisci-pathways
-DTSTAMP:20261124T021049Z
+DTSTAMP:20261201T020812Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Elie Wiesel Prize in Ethics
@@ -3601,6 +3537,71 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Elie Wiesel Prize in Ethics is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gp-fao-schwarz-fellowship-2027-02-01@qc-polisci-pathways
+DTSTAMP:20261201T020812Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: FAO Schwarz Fellowship
+DESCRIPTION:A paid two-year job at a nonprofit for new college graduates wh
+ o want a career in social impact. Each fellow works at one host organizati
+ on\, such as the Museum of the City of New York. You apply to the host pos
+ itions that interest you.\nWhere and when: New York City\, Boston or Phila
+ delphia · 2 years\nWho: College seniors graduating from a four-year colle
+ ge between November 2026 and summer 2027 who can work in the United States
+  for the full two years\nPay: $105\,000 to $115\,000 over the two years\, 
+ plus the host's entry-level benefits\nHow to apply: A résumé and four sh
+ ort essays\nOpens: Open now\n\nDetails: https://maljahmi.github.io/qc-poli
+ sci-pathways/programs.html#gp-fao-schwarz-fellowship\nOfficial website: ht
+ tps://faoschwarzfellowship.org/apply/\nAlways confirm the date on the offi
+ cial website.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-fao-sch
+ warz-fellowship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FAO Schwarz Fellowship is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FAO Schwarz Fellowship is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gp-unc-murap-2027-01-01@qc-polisci-pathways
+DTSTAMP:20261201T020812Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: UNC MURAP
+DESCRIPTION:A paid summer of research with a faculty mentor for students in
+  the humanities and social sciences who plan on a PhD. Political science a
+ nd public policy are on its list of fields. It does not take students who 
+ are headed for professional degrees such as a JD or MPA.\nWhere and when: 
+ Chapel Hill\, North Carolina · 10 weeks in summer\nWho: Rising juniors an
+ d seniors (seniors need at least 12 credits left after the summer). US cit
+ izens\, permanent residents\, US nationals or students with protected stat
+ us\; international students can't apply\nFunding: A stipend (the amount is
+ n't posted) and free campus housing in your own room\nOpens: Open now\n\nD
+ etails: https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-un
+ c-murap\nOfficial website: https://stonecenter.unc.edu/moore-undergraduate
+ -research-apprentice-program/\nAlways confirm the date on the official web
+ site.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-unc-mur
+ ap
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UNC MURAP is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UNC MURAP is due in two days
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT

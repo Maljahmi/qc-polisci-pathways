@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-11-23";
+window.UPDATED = "2026-11-30";
 
 window.PROGRAMS = [
  {
@@ -5131,13 +5131,13 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Opens Dec",
+  "whenB": "Opens Dec 16",
   "whenS": "for summer and fall 2027 programs; deadline not posted",
   "due": "",
   "status": "none",
   "dueMD": "01-15",
-  "opens": "Dec 2026",
-  "opensMD": "12-01",
+  "opens": "Dec 16, 2026",
+  "opensMD": "12-16",
   "meta": "Study abroad · first-generation students",
   "body": "Study abroad scholarships for students with financial need who have never studied abroad. Most recipients are first-generation college students.",
   "warn": "",
@@ -8333,11 +8333,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": true,
   "whenB": "Nov 29",
-  "whenS": "2026 · 8 p.m. New York time · Sept 2027 start",
+  "whenS": "last cycle · Sept 2027 start",
   "due": "2026-11-29",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "11-29",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Beijing, China · 2-year master's",
   "body": "A fully funded master's in China Studies at Peking University: a funded two years abroad for future leaders in any field. QC students apply directly; no nomination.",
@@ -13032,11 +13032,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Nov 27",
-  "whenS": "2026 · spring 2027 (Jan 11–Mar 19); summer roles post later",
+  "whenS": "last cycle · spring 2027; summer 2027 legal internships are posted",
   "due": "2026-11-27",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "11-27",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Washington, D.C., in person, hybrid or remote · about 20 hours a week",
   "body": "Part-time internships in DNC departments like social media, technology, legal, and civic engagement and voter protection.",
@@ -14950,11 +14950,11 @@ window.PROGRAMS = [
   ],
   "paid": false,
   "allOpen": false,
-  "whenB": "Nov 24",
-  "whenS": "2026 · spring 2027; summer about Feb 17, fall Aug 1",
-  "due": "2026-11-24",
+  "whenB": "Feb 17",
+  "whenS": "2027 · summer; fall is due July 14, spring Nov 24",
+  "due": "2027-02-17",
   "status": "confirmed",
-  "dueMD": "11-24",
+  "dueMD": "02-17",
   "opens": "",
   "opensMD": "",
   "meta": "White Plains · 10–15 hours a week, full time in summer",
@@ -16692,6 +16692,213 @@ window.PROGRAMS = [
    [
     "How to apply",
     "The <a href=\"https://support.adc.org/a/internship-program\">online application</a>"
+   ]
+  ]
+ },
+ {
+  "id": "gp-fao-schwarz-fellowship",
+  "name": "<a href=\"https://faoschwarzfellowship.org/apply/\">FAO Schwarz Fellowship</a>",
+  "url": "https://faoschwarzfellowship.org/apply/",
+  "types": [
+   "fellowship",
+   "after"
+  ],
+  "years": [
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 1",
+  "whenS": "2027 · 9 p.m. Eastern · open now",
+  "due": "2027-02-01",
+  "status": "confirmed",
+  "dueMD": "02-01",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "New York City, Boston or Philadelphia · 2 years",
+  "body": "A paid two-year job at a nonprofit for new college graduates who want a career in social impact. Each fellow works at one host organization, such as the Museum of the City of New York. You apply to the host positions that interest you.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "College seniors graduating from a four-year college between November 2026 and summer 2027 who can work in the United States for the full two years"
+   ],
+   [
+    "Pay",
+    "$105,000 to $115,000 over the two years, plus the host's entry-level benefits"
+   ],
+   [
+    "How to apply",
+    "A résumé and four short essays"
+   ]
+  ]
+ },
+ {
+  "id": "gp-unc-murap",
+  "name": "<a href=\"https://stonecenter.unc.edu/moore-undergraduate-research-apprentice-program/\">Moore Undergraduate Research Apprentice Program (MURAP), UNC–Chapel Hill</a>",
+  "url": "https://stonecenter.unc.edu/moore-undergraduate-research-apprentice-program/",
+  "short": "UNC MURAP",
+  "types": [
+   "summer-research"
+  ],
+  "years": [
+   "so",
+   "jr"
+  ],
+  "degrees": [
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 1",
+  "whenS": "2027 · no late applications",
+  "due": "2027-01-01",
+  "status": "confirmed",
+  "dueMD": "01-01",
+  "opens": "Open now",
+  "opensMD": "10-01",
+  "meta": "Chapel Hill, North Carolina · 10 weeks in summer",
+  "body": "A paid summer of research with a faculty mentor for students in the humanities and social sciences who plan on a PhD. Political science and public policy are on its list of fields. It does not take students who are headed for professional degrees such as a JD or MPA.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Rising juniors and seniors (seniors need at least 12 credits left after the summer). US citizens, permanent residents, US nationals or students with protected status; international students can't apply"
+   ],
+   [
+    "Funding",
+    "A stipend (the amount isn't posted) and free campus housing in your own room"
+   ]
+  ]
+ },
+ {
+  "id": "gp-samvid-scholars",
+  "name": "<a href=\"https://samvidscholars.org/how-to-apply/\">Samvid Scholars</a>",
+  "url": "https://samvidscholars.org/how-to-apply/",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Opens Feb",
+  "whenS": "2027 · closes in April; exact dates not posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "February 2027",
+  "opensMD": "02-01",
+  "meta": "Any US university · your first two years of graduate school",
+  "body": "A scholarship for the first two years of graduate school, with two years of leadership training, for students who want to work on large social problems.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students who will be first-year graduate students in 2027–28 in a full-time program of two years or more: JD, MPP or MPA, MPH, MBA, MD, or a master's in the social sciences or STEM. A college GPA of 3.5 or higher. US citizens or DACA recipients. You can apply before you have your admission decisions"
+   ],
+   [
+    "Funding",
+    "Up to $100,000 toward tuition and fees (up to $50,000 a year for two years)"
+   ]
+  ]
+ },
+ {
+  "id": "lp-doj-antitrust-paralegal",
+  "name": "<a href=\"https://www.justice.gov/atr/paralegal-unit\">Department of Justice Antitrust Division paralegal specialists</a>",
+  "url": "https://www.justice.gov/atr/paralegal-unit",
+  "short": "DOJ Antitrust paralegals",
+  "types": [
+   "after"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb",
+  "whenS": "the yearly posting usually goes up on USAJOBS in February",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "February",
+  "opensMD": "02-01",
+  "meta": "New York, Washington, D.C., Chicago or San Francisco · 14-month term, which can be extended",
+  "body": "A full-time job for recent graduates on the federal government's antitrust cases: document review, legal and factual research, and help with briefs and memos. No antitrust experience is needed.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Recent college graduates with strong writing, research and analytical skills. US citizens only; there is a background check and a drug test"
+   ],
+   [
+    "Pay",
+    "Federal salary at the GS-7 level"
+   ],
+   [
+    "How to apply",
+    "On USAJOBS. Antitrust Division postings have ATR in the announcement number, and one class is hired each year"
+   ]
+  ]
+ },
+ {
+  "id": "gp-cuny-mta-internship",
+  "name": "<a href=\"https://www.cuny.edu/mta\">CUNY–MTA Internship Program</a>",
+  "url": "https://www.cuny.edu/mta",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "February",
+  "whenS": "last cycle · summer 2026 applications opened on Handshake in February",
+  "due": "",
+  "status": "last",
+  "dueMD": "",
+  "opens": "February",
+  "opensMD": "02-01",
+  "meta": "New York City · June–August, 34 hours a week",
+  "body": "Paid summer internships for CUNY students at the Metropolitan Transportation Authority, the largest public transit agency in the country. More than 100 spots in areas such as urban planning, law, business and technology.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Registered CUNY students of any class standing with a GPA of 2.8 or higher. Majors vary by position"
+   ],
+   [
+    "Pay",
+    "$22 an hour (summer 2026)"
+   ],
+   [
+    "How to apply",
+    "On Handshake through your college: search the jobs for MTA"
    ]
   ]
  }
