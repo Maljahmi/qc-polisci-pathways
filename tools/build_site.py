@@ -569,7 +569,7 @@ TRACKER = 'https://docs.google.com/spreadsheets/d/1gjCQ993BwtNfZgZxkzykkB982B7k5
 def programs_page():
     main = hero('Opportunities', 'Every internship, fellowship, program and event on this site in one list. Search, tap a popular filter, or narrow it down by goal, year and type.',
                 'united-states-capitol-washington-dc.jpg', 'The United States Capitol in Washington', '50% 50%',
-                '<p class="updated" data-updated></p><p class="updated"><b>Details change often: always check each program\'s official website for the most accurate, up-to-date information before you apply.</b></p><p class="updated cal-line"><b>Get every deadline in your calendar,</b> updated every week: ' + calendar_links() + '. Only <a href="' + 'webcal://maljahmi.github.io/qc-polisci-pathways/deadlines-grad.ics' + '">graduate school</a> or <a href="' + 'webcal://maljahmi.github.io/qc-polisci-pathways/deadlines-law.ics' + '">law school</a> deadlines.</p><p class="updated cal-line"><b>Keep track of your applications</b> in your own spreadsheet: <a href="' + TRACKER + '">Google Sheets</a> · <a href="downloads/Pathways_Application_Tracker.xlsx" download>Excel</a>. Then use "Copy for tracker" under any opportunity.</p>') + '''
+                '<p class="updated" data-updated></p><p class="updated"><b>Details change often: always check each program\'s official website for the most accurate, up-to-date information before you apply.</b></p><p class="updated cal-line"><b>Get every deadline in your calendar,</b> updated every week: ' + calendar_links() + '. Only <a href="' + 'webcal://maljahmi.github.io/qc-polisci-pathways/deadlines-grad.ics' + '">graduate school</a> or <a href="' + 'webcal://maljahmi.github.io/qc-polisci-pathways/deadlines-law.ics' + '">law school</a> deadlines.</p><p class="updated cal-line"><b>Keep track of your applications</b> in your own spreadsheet: <a href="' + TRACKER + '">Google Sheets</a> · <a href="downloads/Pathways_Application_Tracker.xlsx" download>Excel</a>. Then use "Copy for tracker" under any opportunity.</p><p class="updated cal-line"><b>Lists by topic:</b> ' + ' · '.join('<a href="%s">%s</a>' % (f, t) for f, t, *_ in TOPICS) + '.</p>') + '''
 <section class="programs" aria-label="All opportunities">
   <div class="filters">
     <label class="f-search"><span>Search all <span data-count></span> opportunities</span><input type="search" data-f="q" placeholder="A name or topic, like CIA, journalism or Brooklyn" autocomplete="off"></label>
@@ -593,6 +593,55 @@ def programs_page():
     write('programs.html', page('programs.html', 'Internships, fellowships and pre-law programs · Queens College Political Science Pathways',
                                 'Every internship, fellowship, program and event for Queens College students in political science or any major in one searchable list, grouped by month.',
                                 'programs-page', main, ['path-core.js', 'programs.js'], 'programs.html'))
+
+
+# ---------------------------------------------------------------- topic pages
+# One page per common search, with its opportunities written into the page (the Opportunities list is built by script).
+# (file, title, lede, keep, type for the filtered link, picture, alt)
+TOPICS = [
+    ('pre-law-pipeline-programs.html', 'Pre-law pipeline programs',
+     'Programs that help college students get ready for law school: LSAT preparation, mentoring, writing and application help.',
+     lambda p: 'pipeline' in p['types'], 'pipeline', 'courthouses-on-foley-square.jpg', 'Courthouses on Foley Square in Manhattan'),
+    ('paid-summer-internships.html', 'Paid summer internships',
+     'Summer internships in government, law, policy, politics and journalism that are paid or fully funded.',
+     lambda p: 'summer-internship' in p['types'] and p.get('paid') is True, 'summer-internship',
+     'united-states-capitol-washington-dc.jpg', 'The United States Capitol in Washington'),
+    ('fellowships-scholarships.html', 'Fellowships and scholarships',
+     'Fellowships and scholarships for undergraduates and recent graduates, from summer funding to graduate school awards.',
+     lambda p: 'fellowship' in p['types'], 'fellowship', 'new-york-state-capitol-albany-new-york.jpg', 'The New York State Capitol in Albany'),
+    ('summer-research-programs.html', 'Summer research programs',
+     'Summer research programs and institutes for students thinking about a PhD, research jobs or policy work.',
+     lambda p: 'summer-research' in p['types'], 'summer-research', 'manhattan-seen-from-queens-college.jpg', 'Manhattan seen from Queens College'),
+]
+
+
+def topic_when(p, today):
+    import datetime
+    if p.get('due') and p.get('status') in ('confirmed', 'estimate') and datetime.date.fromisoformat(p['due']) >= today:
+        d = datetime.date.fromisoformat(p['due'])
+        return 'Due %s %d, %d%s' % (d.strftime('%b'), d.day, d.year, ' (estimated)' if p['status'] == 'estimate' else '')
+    return ' '.join(x for x in (p.get('whenB'), p.get('whenS')) if x)
+
+
+def topic_pages():
+    import datetime
+    today = datetime.date.today()
+    for fname, title, lede, keep, ftype, pic, alt in TOPICS:
+        rows = [p for p in PROGRAMS if keep(p)]
+        dated = lambda p: p.get('due') and p.get('status') in ('confirmed', 'estimate') and datetime.date.fromisoformat(p['due']) >= today
+        rows.sort(key=lambda p: (0, p['due']) if dated(p) else (1, re.sub('<[^>]+>', '', p['name']).lower()))
+        items = ''.join('<li><h3>%s</h3><p>%s</p></li>' % (
+            p['name'], ' · '.join(x for x in (p.get('meta'), topic_when(p, today)) if x)) for p in rows)
+        others = ' · '.join('<a href="%s">%s</a>' % (f, t) for f, t, *_ in TOPICS if f != fname)
+        main = hero(title, lede, pic, alt, '50% 50%',
+                    '<p class="updated"><b>Details change often: always check each program\'s official website for the most accurate, up-to-date information before you apply.</b></p>') + f'''
+<section class="topic" aria-label="{H.escape(title)}">
+  <p class="topic-count">{len(rows)} opportunities, soonest deadlines first. To filter by your year or goal, save them or add them to your calendar, <a href="programs.html?type={ftype}">open them in Opportunities</a>.</p>
+  <ol class="topic-list">{items}</ol>
+  <p class="topic-more">More lists: {others}.</p>
+</section>'''
+        write(fname, page(fname, '%s for college students · Queens College Political Science Pathways' % title,
+                          '%s Listed by deadline for Queens College and CUNY students in any major.' % lede, 'topic-page', main))
 
 
 # ---------------------------------------------------------------- about
@@ -707,6 +756,7 @@ if __name__ == '__main__':
     law_page()
     guides_pages()
     programs_page()
+    topic_pages()
     jobs_page()
     about_page()
     old_links()

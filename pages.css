@@ -219,6 +219,12 @@
 .p-act:active, .p-ics-all:active { transform: scale(0.98); }
 .p-copied { margin-top: 10px; font-size: var(--t-small); }
 .p-copied a { color: inherit; text-decoration: underline; }
+.topic { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
+.topic-count, .topic-more { font-size: var(--t-small); }
+.topic-list { list-style: none; padding: 0; margin: 24px 0; }
+.topic-list li { padding: 16px 0; border-top: 1px solid var(--line, #ddd); }
+.topic-list h3 { margin: 0 0 4px; font-size: var(--t-body); }
+.topic-list p { margin: 0; font-size: var(--t-small); color: var(--muted); }
 .p-save { margin-left: auto; }
 .p-save[aria-pressed="true"], .p-ics-all { background: var(--ink); color: #fff; }
 @media (hover: hover) and (pointer: fine) { .p-act:not([aria-pressed="true"]):hover { background: #e2e2dd; } .p-ics-all:hover { background: var(--accent-strong); } }
