@@ -690,7 +690,7 @@ def search_index():
 
 
 def sitemap():
-    pages = sorted(f for f in os.listdir(HERE) if f.endswith('.html') and not f.startswith('_') and f != 'index.html')
+    pages = sorted(f for f in os.listdir(HERE) if f.endswith('.html') and not f.startswith(('_', 'google')) and f != 'index.html')
     urls = ''.join('  <url><loc>%s</loc></url>\n' % (SITE + f) for f in [''] + pages)
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
 
