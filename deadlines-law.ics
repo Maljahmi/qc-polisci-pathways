@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:gp-nyc-ladders-leaders-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: NYC Ladders for Leaders (estimated)
@@ -37,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-summer-youth-employment-program-2027-03-12@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Deadline: SYEP summer jobs (estimated)
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apaics-congressional-internship-2026-12-18@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: APAICS congressional internship
@@ -90,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-truman-scholarship-2027-02-02@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Truman Scholarship
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-coro-fellows-program-public-2027-01-12@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Coro Fellows Program
@@ -142,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-nyc-urban-fellows-2027-01-11@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: NYC Urban Fellows
@@ -170,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-cuny-law-pipeline-justice-2027-07-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Deadline: CUNY Law Pipeline to Justice
@@ -201,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-manhattan-da-college-internship-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Manhattan DA spring internship
@@ -229,7 +229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-attorney-sdny-2027-02-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: SDNY U.S. Attorney spring internship
@@ -256,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-attorney-edny-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: EDNY U.S. Attorney summer internship
@@ -280,8 +280,38 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:lp-lsac-plus-guided-journey-2027-01-31@qc-polisci-pathways
+DTSTAMP:20261208T020933Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: LSAC Plus\, Guided Journey
+DESCRIPTION:Support for your whole application year\, including 2 free LSAT
+ s\, Score Preview\, CAS and LawHub Advantage.\nWhere and when: Virtual coh
+ ort · optional in-person meetups · free\nWho: Anyone applying in the nex
+ t cycle (seniors\, grads)\; US citizens or nationals\, permanent residents
+ \, TPS holders\, DACA recipients\, asylum seekers\nCost: Free and virtual.
+  Covers two LSATs with Score Preview\, CAS with up to six law school repor
+ ts\, and LawHub Advantage\nOpens: Open now\n\nDetails: https://maljahmi.gi
+ thub.io/qc-polisci-pathways/programs.html#lp-lsac-plus-guided-journey\nOff
+ icial website: https://www.lsac.org/discover-law/access-and-community-law-
+ school/plus-program\nAlways confirm the date on the official website.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#lp-lsac-pl
+ us-guided-journey
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LSAC Plus\, Guided Journey is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LSAC Plus\, Guided Journey is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lp-aba-legal-opportunity-scholarship-2027-03-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: ABA Legal Opportunity Scholarship
@@ -308,7 +338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-columbia-law-lead-2027-06-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Deadline: Columbia Law LEAD
@@ -334,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-harvard-law-junior-deferral-2027-07-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Deadline: Harvard Law Junior Deferral (estimated)
@@ -362,7 +392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-belle-zeller-scholarship-2027-02-26@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: Belle Zeller Scholarship
@@ -391,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-gilman-scholarship-2027-02-25@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Deadline: Gilman Scholarship
@@ -420,7 +450,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-fulbright-uk-summer-institutes-2027-02-02@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Fulbright UK Summer Institutes
@@ -450,7 +480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-huntington-public-service-award-2027-02-09@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: Huntington Public Service Award
@@ -477,7 +507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-thedream-us-scholarship-2027-02-28@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: TheDream.US National Scholarship
@@ -508,7 +538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apia-scholars-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: APIA Scholars
@@ -536,7 +566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-teach-for-america-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Teach For America
@@ -565,7 +595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-white-house-internship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: White House internship (summer)
@@ -594,7 +624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-supreme-court-internship-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Supreme Court internship
@@ -623,8 +653,38 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:gp-cair-national-internships-2027-04-01@qc-polisci-pathways
+DTSTAMP:20261208T020933Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: CAIR internships (spring) (estimated)
+DESCRIPTION:Civil-rights advocacy\, research and government-affairs interns
+ hips at the Council on American-Islamic Relations. You can do them remotel
+ y from Queens.\nWhere and when: Remote or Washington\, D.C. · about 10 we
+ eks\, 10–20 hours a week\nWho: Undergraduate and graduate students in an
+ y major\, full or part time\; background check\nPay: Summer: $1\,500 stipe
+ nd. Spring and fall: unpaid\, for credit\nOpens: Open now\nThis date is an
+  estimate.\n\nDetails: https://maljahmi.github.io/qc-polisci-pathways/prog
+ rams.html#gp-cair-national-internships\nOfficial website: https://www.cair
+ .com/get-involved/internships/\nAlways confirm the date on the official we
+ bsite.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#gp-cair-na
+ tional-internships
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CAIR internships (spring) is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CAIR internships (spring) is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gp-mpac-cldp-2026-12-29@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: MPAC Hill program (estimated)
@@ -654,7 +714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-muslim-public-service-network-2027-04-30@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Deadline: Muslim Public Service Network
@@ -683,7 +743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-arab-american-leadership-program-2026-12-13@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: Arab American Leadership Program
@@ -713,7 +773,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-doj-civil-rights-internships-2027-06-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Deadline: Justice Department Civil Rights Division internships
@@ -744,7 +804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-apaics-congressional-fellowship-2026-12-18@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: APAICS Congressional Fellowship
@@ -773,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-trials-pre-law-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: TRIALS pre-law program
@@ -804,7 +864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-victory-congressional-internship-2027-01-04@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Victory Congressional Internship
@@ -833,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-fordham-ideal-2027-01-30@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Deadline: Fordham Law IDEAL
@@ -869,7 +929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-hudson-political-studies-2027-03-16@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Deadline: Hudson Political Studies
@@ -903,7 +963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-institute-responsible-citizenship-2027-01-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Institute for Responsible Citizenship
@@ -934,7 +994,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gp-udall-native-american-congressional-internship-2027-01-15@qc-polisci
  -pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Udall Native American internship
@@ -965,7 +1025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-usc-gould-ascend-2027-03-31@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Deadline: USC ASCEND pre-law
@@ -995,7 +1055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-fsu-summer-for-undergraduates-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: FSU Law summer program
@@ -1024,7 +1084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-uva-roadmap-scholars-2027-02-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: UVA Law Roadmap Scholars
@@ -1059,7 +1119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-bu-summer-pre-law-academy-2027-02-26@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Deadline: BU Summer Pre-Law Academy (estimated)
@@ -1094,7 +1154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-cumberland-connection-2027-02-15@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Cumberland Connection (Samford)
@@ -1126,7 +1186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-unlv-douglas-prelaw-fellowship-2027-02-19@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Deadline: UNLV PreLaw Fellowship
@@ -1158,8 +1218,71 @@ TRIGGER:-P2D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:lp-ny-leo-2027-01-15@qc-polisci-pathways
+DTSTAMP:20261208T020933Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: NY LEO (NY State courts)
+DESCRIPTION:A five-week live-in program run by the New York State courts fo
+ r graduates about to start law school: first-year subjects\, legal researc
+ h and writing\, court visits and meetings with judges.\nWhere and when: Ne
+ w York State Judicial Institute\, live on campus · 5 weeks full time in t
+ he summer before law school\nWho: New York State residents (or students pl
+ anning to attend a New York law school) from groups traditionally underrep
+ resented in law who have graduated\, taken the LSAT and applied to law sch
+ ool\nCost: Not stated on the official page\nApply: Email the NY LEO applic
+ ation to NY_LEO_App@nycourts.gov. Last cycle had rounds from Dec 1 to May\
+ , and a waitlist\nOpens: Open now\n\nDetails: https://maljahmi.github.io/q
+ c-polisci-pathways/programs.html#lp-ny-leo\nOfficial website: https://www.
+ nycourts.gov/legal-education-opportunity-program-ny-leo\nAlways confirm th
+ e date on the official website.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#lp-ny-leo
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NY LEO (NY State courts) is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NY LEO (NY State courts) is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lp-dla-piper-raja-gaddipati-fellowship-2027-01-15@qc-polisci-pathways
+DTSTAMP:20261208T020933Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: DLA Piper Gaddipati Fellowship
+DESCRIPTION:A paid six-week internship inside a large law firm\, with resea
+ rch projects\, lectures and mentoring\, for students about to apply to law
+  school.\nWhere and when: DLA Piper U.S. offices · 6 weeks full time in s
+ ummer\nWho: Rising seniors or recent graduates applying to law school with
+ in a year\, who have taken or plan to take the LSAT\nPay: Paid (amount not
+  posted). Housing and travel are on you\nApply: Résumé\, cover letter\, 
+ unofficial transcript and two letters\, then recorded and live video inter
+ views\nOpens: Dec 7\n\nDetails: https://maljahmi.github.io/qc-polisci-path
+ ways/programs.html#lp-dla-piper-raja-gaddipati-fellowship\nOfficial websit
+ e: https://www.dlapiper.com/en-us/about-us/raja-gaddipati-fellowship\nAlwa
+ ys confirm the date on the official website.
+URL:https://maljahmi.github.io/qc-polisci-pathways/programs.html#lp-dla-pip
+ er-raja-gaddipati-fellowship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DLA Piper Gaddipati Fellowship is due in two weeks
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DLA Piper Gaddipati Fellowship is due in two days
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lp-lsac-new-york-forum-2027-10-08@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY:Event: LSAC Law School Forum\, New York
@@ -1182,7 +1305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-lsac-digital-forums-2027-02-04@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Event: LSAC Digital Law School Forums
@@ -1204,7 +1327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-roosevelt-house-public-programs-2026-12-09@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Event: Roosevelt House Public Policy Institute talks
@@ -1227,7 +1350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lp-westchester-da-internship-2027-02-17@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Deadline: Westchester County District Attorney internships
@@ -1256,7 +1379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-excelsior-service-fellowship-2027-03-01@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: New York State Excelsior Service Fellowship (estimated)
@@ -1287,7 +1410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-heritage-young-leaders-program-2027-01-31@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Heritage Young Leaders
@@ -1320,7 +1443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-abf-summer-undergraduate-research-2027-01-14@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: American Bar Foundation SURF
@@ -1355,7 +1478,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gp-elie-wiesel-prize-in-ethics-2027-01-20@qc-polisci-pathways
-DTSTAMP:20261205T222243Z
+DTSTAMP:20261208T020933Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Deadline: Elie Wiesel Prize in Ethics

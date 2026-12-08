@@ -17,6 +17,7 @@ SRC = open(os.path.join(ROOT, 'classic', 'index.html'), encoding='utf-8').read()
 DATA = open(os.path.join(ROOT, 'data.js'), encoding='utf-8').read()
 a = DATA.index('window.PROGRAMS = ') + len('window.PROGRAMS = ')
 PROGRAMS, _ = json.JSONDecoder().raw_decode(DATA[a:])
+UPDATED = re.search(r'window.UPDATED = "([0-9-]+)"', DATA).group(1)
 b = DATA.index('window.ALIASES = ') + len('window.ALIASES = ')
 ALIASES, _ = json.JSONDecoder().raw_decode(DATA[b:])
 PIDS = {p['id'] for p in PROGRAMS}
@@ -70,6 +71,67 @@ GROUPS = [
     ('money', 'Paying for it', ['g-pay', 'g-funding']),
     ('support', 'Support and your situation', ['g-daca', 'g-transfer', 'g-support']),
 ]
+# Search-result titles for guides, where the short title alone is too vague (the page heading stays the short title).
+GUIDE_TITLE = {
+    'g-start': 'Start here: graduate school',
+    'l-gap': 'Gap years before law school',
+    'l-lsat': 'LSAT dates, costs and fee waivers',
+    'g-visit': 'PhD visit programs for undergraduates',
+    'g-apply': 'Applying to political science PhD programs',
+    'g-samples': 'Sample résumé and academic CV',
+    'g-letters': 'How to ask for a recommendation letter',
+    'g-social': 'How to talk to your professors',
+    'g-intl': 'Careers in international affairs and the Foreign Service',
+    'g-politics': 'Jobs in politics and campaigns',
+    'g-teach': 'How to become a social studies teacher',
+    'g-pay': 'Paying for graduate school and law school',
+    'g-fields': 'Journalism, nonprofit and government internships',
+    'g-jobs': 'Jobs with a political science degree',
+    'l-qc': 'Queens College and CUNY pre-law resources',
+    'g-pair': 'Minors and second majors to pair with political science',
+    'g-methods': 'Statistics and R for political science students',
+    'g-daca': 'Undocumented and DACA students: school and work',
+    'g-search': 'Job search tools and AI for students',
+    'g-present': 'Presenting undergraduate research: conferences and journals',
+}
+# Search-result descriptions for guides (the one-line text above is shown on the site).
+GUIDE_DESC = {
+    'guide-how-to-use.html': 'How to use this site in five steps: pick your goal and year, read your path, find opportunities, save them and set reminders. Includes a ten-minute route.',
+    'guide-start-graduate.html': "Graduate school for Queens College political science majors: three ground rules for funded PhDs and policy master's programs, and the first steps to take.",
+    'guide-glossary.html': 'Glossary of graduate school and law school terms in plain English, from predoc, PhD, MPP and MPA to the LSAT, with links to the pages that explain each.',
+    'guide-start-law.html': 'Law school starting point for Queens College students: free pre-law programs, NYC internships, scholarships and LSAT logistics, plus three ground rules.',
+    'guide-professors.html': 'How to talk to professors: office hours, an email you can copy, and why helping with research in any department, not only political science, counts.',
+    'guide-pair-your-major.html': 'Minors and second majors to pair with political science, such as philosophy, history and urban studies, and which questions each one helps you study.',
+    'guide-writing.html': 'Writing well for class papers, policy memos and applications: Writing Center help in Kiely Hall, writing-intensive courses, books, videos and AI use.',
+    'guide-methods.html': 'Statistics and R for political science students: Queens College courses like PSCI 200 and DATA 205, free self-study sources and summer methods programs.',
+    'guide-qc-prelaw.html': 'Pre-law advising, the Legal Studies minor, clubs and scholarships at Queens College and CUNY, and which research programs turn away law-bound students.',
+    'guide-prelaw-research.html': 'Research as a pre-law student: honors theses, methods courses, faculty research work and data jobs at legal groups that build your law school application.',
+    'guide-rbsi.html': 'First-hand notes on the Ralph Bunche Summer Institute from a Queens College student who attended, covering applying, the program and what came after.',
+    'guide-statements.html': 'Statement of purpose help: choosing programs that fit, who to ask for feedback at Queens College, and why AI should proofread your draft, not write it.',
+    'guide-letters.html': 'Recommendation letters: how to ask professors or supervisors, when to ask before the deadline, what to send in one email, and a sample email to copy.',
+    'guide-applying.html': 'Applying to political science PhD programs: deadlines, application fees from $75 to $125, which programs waive them, the GRE and the rest of the file.',
+    'guide-phd-visits.html': 'PhD visit programs that pay for campus trips, hotels and meals, and when to apply (the summer before senior year), plus fee waivers if you miss them.',
+    'guide-lsat.html': 'LSAT fee waiver, 2026-27 test dates, registration deadlines and what the LSAT, CAS and school reports cost, with tips on when to apply for a waiver.',
+    'guide-resume-cv.html': 'Sample one-page résumé and academic CV for a political science student, with advice on which to use for jobs, PhD programs, predocs and research programs.',
+    'guide-law-resume.html': 'Sample law school résumé for a political science major, showing hours per week for jobs, an interests line, no objective statement and legal experience.',
+    'guide-gap-years.html': 'Gap year before law school: why most law students worked first, how that work can shape your personal statement, and keeping letters and the LSAT on track.',
+    'guide-scholarships.html': 'Scholarships and funding at Queens College: the General Application each semester, national awards through Honors and Scholarships, and study abroad aid.',
+    'guide-journalism-nonprofits-government.html': 'Paid journalism, nonprofit and government internships and fellowships for students not heading straight to graduate school, including NYPIRG and City Year.',
+    'guide-job-search.html': 'Job search tools for students: HireQC on Handshake, résumé reviews, free certificates, job simulations, micro-internships and job alerts, plus AI tips.',
+    'guide-network.html': 'Building a professional network in New York City: asking professors, using the career center, going to events and career fairs, and following up by email.',
+    'guide-politics-campaigns.html': 'Campaign jobs, party internships and poll work for students, what field organizers do, and how to get started in New York elections, whatever your party.',
+    'guide-getting-involved.html': 'Getting involved at Queens College: clubs on UKnighted, Model United Nations, student government, leadership roles and honor societies for applications.',
+    'guide-presenting-research.html': 'Presenting undergraduate research: preparing a paper and abstract, and conferences and journals at Queens College, CUNY and beyond that take student work.',
+    'guide-international-affairs.html': "International affairs careers: Foreign Service, United Nations, think tanks, the International Politics track at Queens College and master's degrees.",
+    'guide-teaching.html': 'Becoming a social studies teacher with a political science major: certification at Queens College, NYC Teaching Fellows and other routes.',
+    'guide-paying-for-school.html': "Paying for graduate and law school: funded PhDs, the new federal loan limits, loan forgiveness and ways to lower the cost of a master's degree.",
+    'guide-dual-degrees.html': "Dual degrees pairing law school with a policy or international affairs master's, such as JD/MPA programs, finished in four years instead of five.",
+    'guide-undocumented-daca.html': 'Support for undocumented and DACA students at Queens College and CUNY: immigrant student services, free legal help, paying for school and work rules.',
+    'guide-transfer-working.html': 'Transfer and working students at Queens College: credit evaluation, transfer advising, work-study, flexible courses and internships for credit.',
+    'guide-support.html': 'Campus support at Queens College: free counseling, crisis lines, the Knights Table food pantry, emergency grants and disability services for students.',
+    'guide-ai.html': "Using AI in a job search: how it helps with LinkedIn and Handshake profiles, finding jobs and interview practice, and why it shouldn't write applications.",
+    'guide-jobs.html': 'Common first jobs for political science majors, such as legislative aide, with what each does, what employers ask for and typical pay in New York.',
+}
 G = {g[0]: g for g in GUIDES}
 DEGREES = [
     ('phd', 'PhD', 'g-phd', ['g-phd-about', 'g-phd-fields'], 'g-timeline'),
@@ -79,7 +141,7 @@ DEGREES = [
     ('ma', 'MA', 'g-ma', ['g-ma-about'], 'g-ma-timeline'),
 ]
 LINKS = {
-    'home': 'index.html', 'grad': 'grad.html', 'law': 'law.html', 'about': 'about.html', 'opportunities': 'programs.html',
+    'home': './', 'grad': 'grad.html', 'law': 'law.html', 'about': 'about.html', 'opportunities': 'programs.html',
     'all-db': 'programs.html', 'g-opps': 'programs.html?degree=grad', 'g-opps-db': 'programs.html?degree=grad',
     'l-opps': 'programs.html?degree=jd', 'l-opps-db': 'programs.html?degree=jd', 'l-jd-db': 'programs.html?degree=jd',
     'g-degrees': 'grad.html#degrees', 'g-years': 'grad.html#path', 'l-years': 'law.html#path', 'l-jd': 'law.html#path',
@@ -181,9 +243,31 @@ CAREER_CENTER = 'https://www.qc.cuny.edu/academics/cei/'
 
 
 SITE = 'https://maljahmi.github.io/qc-polisci-pathways/'  # the live address, for the search and link-preview tags and the sitemap
+BRAND = ' · Political Science Pathways'  # added to a search title only when the result stays under 66 characters
+CRUMBS = {'grad.html': 'Graduate school', 'law.html': 'Law school', 'jobs.html': 'Jobs', 'programs.html': 'Opportunities',
+          'guides.html': 'Guides', 'about.html': 'About'}
 
 
-def page(fname, title, desc, body_class, main, scripts=(), here=''):
+def seo_title(t):
+    return t + BRAND if len(t + BRAND) <= 65 else t
+
+
+def ld_json(fname, title, extra=()):
+    """Structured data for search engines: the breadcrumb trail, plus anything the page adds."""
+    topics = {t[0]: t[1] for t in TOPICS}
+    trail = [('Home', SITE)]
+    if fname.startswith('guide-'):
+        trail.append(('Guides', SITE + 'guides.html'))
+    elif fname in topics:
+        trail.append(('Opportunities', SITE + 'programs.html'))
+    trail.append((topics.get(fname) or CRUMBS.get(fname) or title.split(' · ')[0], SITE + fname))
+    graph = [{'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(trail)]}] + list(extra)
+    s = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/')
+    return '<script type="application/ld+json">' + s + '</script>'
+
+
+def page(fname, title, desc, body_class, main, scripts=(), here='', ld=(), canon=None):
     links = ''.join('<a href="%s"%s>%s</a>' % (u, ' aria-current="page"' if u == here else '', t) for u, t in NAV)
     return f'''<!doctype html>
 <html lang="en">
@@ -192,15 +276,18 @@ def page(fname, title, desc, body_class, main, scripts=(), here=''):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{H.escape(title)}</title>
 <meta name="description" content="{H.escape(desc)}">
-<link rel="canonical" href="{SITE}{fname}">
+<link rel="canonical" href="{SITE}{canon or fname}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Queens College Political Science Pathways">
 <meta property="og:title" content="{H.escape(title)}">
 <meta property="og:description" content="{H.escape(desc)}">
-<meta property="og:url" content="{SITE}{fname}">
+<meta property="og:url" content="{SITE}{canon or fname}">
 <meta property="og:image" content="{SITE}assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#E71939">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+{ld_json(fname, title, ld)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400..700&family=Libre+Baskerville:wght@400;700&display=swap">
@@ -212,9 +299,9 @@ def page(fname, title, desc, body_class, main, scripts=(), here=''):
 <body class="path-page sub {body_class}">
 
 <header class="topbar">
-  <a class="wordmark" href="index.html"><span class="long">Queens College Political Science </span>Pathways</a>
+  <a class="wordmark" href="./"><span class="long">Queens College Political Science </span>Pathways</a>
   <nav class="top-links" aria-label="Main">{links}</nav>
-  <a class="btn btn-small" href="index.html#path">Find your year</a>
+  <a class="btn btn-small" href="./#path">Find your year</a>
 </header>
 
 <main>
@@ -225,7 +312,7 @@ def page(fname, title, desc, body_class, main, scripts=(), here=''):
   <div class="foot-top">
     <div class="invite">
       <h2>Start with<br>this semester</h2>
-      <a class="btn btn-ink" href="index.html#path">Find your year</a>
+      <a class="btn btn-ink" href="./#path">Find your year</a>
     </div>
     <nav class="foot-links" aria-label="More">{''.join('<a href="%s">%s</a>' % (u, t) for u, t in NAV)}<a href="{CAREER_CENTER}">QC Career Center</a></nav>
   </div>
@@ -293,7 +380,7 @@ def grad_page():
                 'new-york-state-capitol-albany-new-york.jpg', 'Inside the New York State Capitol in Albany', '50% 40%') + f'''
 <section class="degrees" id="degrees" aria-labelledby="deg-h">
   <h2 id="deg-h">Which degree?</h2>
-  <p class="sec-lede">Pick one. The details, the year-by-year path and the programs below all switch to it. Not sure? <a href="index.html#quiz">Take the quiz</a>.</p>
+  <p class="sec-lede">Pick one. The details, the year-by-year path and the programs below all switch to it. Not sure? <a href="./#quiz">Take the quiz</a>.</p>
   <div class="deg-band" role="group" aria-label="Degree">{''.join(band)}</div>
   <div class="deg-panels article">{''.join(panels)}</div>
 </section>
@@ -308,7 +395,7 @@ def grad_page():
   <h2 id="mg-h">Guides for graduate school</h2>
   {guide_list(grad_guides)}
 </section>'''
-    write('grad.html', page('grad.html', 'Graduate school guide · Queens College Political Science Pathways',
+    write('grad.html', page('grad.html', 'Graduate school guide: PhD, predoc, MPP, MPA and MA',
                             'PhD, predoc, MPP, MPA and MA for Queens College students in political science or any major: the degrees, a year-by-year path and the programs to apply to.',
                             'grad-page', main, ['path-core.js', 'subject.js'], 'grad.html'))
 
@@ -318,7 +405,7 @@ def law_page():
     t1, takes = section('l-path')
     t2, fields = section('l-fields')
     law_guides = ['l-start', 'g-social', 'l-qc', 'l-research', 'g-letters', 'g-help', 'l-lsat', 'l-sample', 'l-gap', 'g-funding', 'g-fields', 'g-network']
-    main = hero('Law school', 'The JD: what admissions weighs, what to do each year, the fields of law, pre-law programs and internships, and the LSAT. Not sure law school is for you? <a href="index.html#quiz">Take the quiz</a>.',
+    main = hero('Law school', 'The JD: what admissions weighs, what to do each year, the fields of law, pre-law programs and internships, and the LSAT. Not sure law school is for you? <a href="./#quiz">Take the quiz</a>.',
                 'courthouses-on-foley-square.jpg', 'The courthouses on Foley Square in Lower Manhattan', '50% 30%') + f'''
 <section class="article-band" id="takes" aria-labelledby="takes-h">
   <h2 id="takes-h">{H.escape(t1)}</h2>
@@ -340,7 +427,7 @@ def law_page():
   <h2 id="mg-h">Guides for law school</h2>
   {guide_list(law_guides)}
 </section>'''
-    write('law.html', page('law.html', 'Law school and pre-law guide · Queens College Political Science Pathways',
+    write('law.html', page('law.html', 'Law school and pre-law guide for political science majors',
                            'Law school for Queens College students in political science or any major: what admissions weighs, the fields of law, a year-by-year path, the LSAT and the programs to apply to.',
                            'law-page', main, ['path-core.js', 'subject.js'], 'law.html'))
 
@@ -401,11 +488,11 @@ def guides_pages():
 {progs}
 <nav class="guide-nav" aria-label="More guides">
   {('<a class="prev" href="%s">Previous: %s</a>' % (prev_g[1], H.escape(prev_g[2]))) if prev_g else '<span></span>'}
-  <a class="back" href="index.html#path">Back to your year</a>
+  <a class="back" href="./#path">Back to your year</a>
   {('<a class="next" href="%s">Next: %s</a>' % (next_g[1], H.escape(next_g[2]))) if next_g else '<span></span>'}
 </nav>'''
-        write(fname, page(fname, '%s · Queens College Political Science Pathways' % title, line + '.', 'guide-page', main,
-                          ['path-core.js', 'guide.js'], 'guides.html'))
+        write(fname, page(fname, seo_title(GUIDE_TITLE.get(gid, title)), GUIDE_DESC.get(fname, line + '.'), 'guide-page', main,
+                          ['path-core.js', 'guide.js'], 'guides.html', canon='jobs.html' if gid == 'g-jobs' else None))
     # the index
     groups = ''
     for key, name, ids in GROUPS:
@@ -417,7 +504,7 @@ def guides_pages():
         groups += f'<section class="guide-group" id="{key}" aria-labelledby="gg-{key}"><div class="gg-side"><h2 id="gg-{key}">{name}</h2>{pic}</div><ul class="guide-list big">{items}</ul></section>'
     main = hero('Guides', 'How to do the things on the path: talk to professors, ask for letters, take the LSAT, find funding and apply. Each guide ends with programs to apply to.',
                 'manhattan-seen-from-queens-college.jpg', 'The Manhattan skyline seen across the Queens College Quad', '40% 70%') + f'<div class="guide-groups">{samples_block()}{groups}</div>'
-    write('guides.html', page('guides.html', 'Guides · Queens College Political Science Pathways',
+    write('guides.html', page('guides.html', 'Guides for political science students',
                               'Guides for Queens College students in political science or any major: professors, letters, statements, the LSAT, funding and applying.',
                               'guides-index', main, [], 'guides.html'))
 
@@ -469,8 +556,8 @@ def jobs_page():
   <p>Queens College's <a href="{CAREER_CENTER}">Center for Career Engagement and Internships</a> reviews résumés, runs mock interviews and career fairs, and posts jobs on HireQC (Handshake). It's in Frese Hall 213; book a career educator on <a href="https://www.qc.cuny.edu/navigate/">QC Navigate</a>.</p>
   <a class="btn btn-ink" href="{CAREER_CENTER}">Visit the career center</a>
 </section>'''
-    write('jobs.html', page('jobs.html', 'Jobs after college · Queens College Political Science Pathways',
-                            'Jobs for Queens College political science majors: what you can do with the degree, what employers ask for, and how to land a job.',
+    write('jobs.html', page('jobs.html', 'What can you do with a political science degree? Jobs and pay',
+                            'What you can do with a political science degree: common first jobs, what employers ask for, what they pay in New York, and how to land one.',
                             'jobs-page', main, ['path-core.js', 'guide.js'], 'jobs.html'))
 
 
@@ -590,7 +677,7 @@ def programs_page():
   <div class="p-list"></div>
   <p class="p-note">Dates are this cycle's where posted; otherwise last cycle's, which are usually close. Confirm on the official page.</p>
 </section>'''
-    write('programs.html', page('programs.html', 'Internships, fellowships and pre-law programs · Queens College Political Science Pathways',
+    write('programs.html', page('programs.html', 'Political science internships, fellowships and programs',
                                 'Every internship, fellowship, program and event for Queens College students in political science or any major in one searchable list, grouped by month.',
                                 'programs-page', main, ['path-core.js', 'programs.js'], 'programs.html'))
 
@@ -599,49 +686,84 @@ def programs_page():
 # One page per common search, with its opportunities written into the page (the Opportunities list is built by script).
 # (file, title, lede, keep, type for the filtered link, picture, alt)
 TOPICS = [
-    ('pre-law-pipeline-programs.html', 'Pre-law pipeline programs',
+    ('pre-law-pipeline-programs.html', 'Pre-law pipeline programs', 'Pre-law pipeline programs for CUNY and college students',
      'Programs that help college students get ready for law school: LSAT preparation, mentoring, writing and application help.',
      lambda p: 'pipeline' in p['types'], 'pipeline', 'courthouses-on-foley-square.jpg', 'Courthouses on Foley Square in Manhattan'),
-    ('paid-summer-internships.html', 'Paid summer internships',
+    ('political-science-internships.html', 'Internships for political science majors', 'Political science internships: summer, fall and spring',
+     'Internships in government, law, policy, politics, journalism and international affairs, paid and unpaid, for every term.',
+     lambda p: any(t in p['types'] for t in ('summer-internship', 'fall-internship', 'spring-internship')), None,
+     'main-st-qns-college-td-32-queens.jpg', 'Queens Hall on the Queens College campus, seen from Main Street'),
+    ('paid-summer-internships.html', 'Paid summer internships', 'Paid summer internships in government, law and policy',
      'Summer internships in government, law, policy, politics and journalism that are paid or fully funded.',
      lambda p: 'summer-internship' in p['types'] and p.get('paid') is True, 'summer-internship',
      'united-states-capitol-washington-dc.jpg', 'The United States Capitol in Washington'),
-    ('fellowships-scholarships.html', 'Fellowships and scholarships',
+    ('fellowships-scholarships.html', 'Fellowships and scholarships', 'Fellowships and scholarships for college students',
      'Fellowships and scholarships for undergraduates and recent graduates, from summer funding to graduate school awards.',
      lambda p: 'fellowship' in p['types'], 'fellowship', 'new-york-state-capitol-albany-new-york.jpg', 'The New York State Capitol in Albany'),
-    ('summer-research-programs.html', 'Summer research programs',
+    ('summer-research-programs.html', 'Summer research programs', 'Summer research programs for political science students',
      'Summer research programs and institutes for students thinking about a PhD, research jobs or policy work.',
      lambda p: 'summer-research' in p['types'], 'summer-research', 'manhattan-seen-from-queens-college.jpg', 'Manhattan seen from Queens College'),
+    ('application-deadlines.html', 'Deadlines by month', 'Internship and fellowship deadlines by month',
+     'Every upcoming application deadline on this site, month by month: internships, fellowships, research programs and pre-law programs.',
+     lambda p: topic_dated(p) and not p.get('event'), None,
+     'courthouses-on-foley-square.jpg', 'Courthouses on Foley Square in Manhattan'),
 ]
+
+
+def topic_dated(p):
+    import datetime
+    return bool(p.get('due') and p.get('status') in ('confirmed', 'estimate')
+                and datetime.date.fromisoformat(p['due']) >= datetime.date.today())
 
 
 def topic_when(p, today):
     import datetime
-    if p.get('due') and p.get('status') in ('confirmed', 'estimate') and datetime.date.fromisoformat(p['due']) >= today:
+    if topic_dated(p):
         d = datetime.date.fromisoformat(p['due'])
-        return 'Due %s %d, %d%s' % (d.strftime('%b'), d.day, d.year, ' (estimated)' if p['status'] == 'estimate' else '')
+        word = 'Event' if p.get('event') else 'Due'
+        return '%s %s %d, %d%s' % (word, d.strftime('%b'), d.day, d.year, ' (estimated)' if p['status'] == 'estimate' else '')
     return ' '.join(x for x in (p.get('whenB'), p.get('whenS')) if x)
 
 
 def topic_pages():
     import datetime
     today = datetime.date.today()
-    for fname, title, lede, keep, ftype, pic, alt in TOPICS:
+    plain = lambda p: re.sub('<[^>]+>', '', p['name'])
+    for fname, title, stitle, lede, keep, ftype, pic, alt in TOPICS:
         rows = [p for p in PROGRAMS if keep(p)]
-        dated = lambda p: p.get('due') and p.get('status') in ('confirmed', 'estimate') and datetime.date.fromisoformat(p['due']) >= today
-        rows.sort(key=lambda p: (0, p['due']) if dated(p) else (1, re.sub('<[^>]+>', '', p['name']).lower()))
-        items = ''.join('<li><h3>%s</h3><p>%s</p></li>' % (
-            p['name'], ' · '.join(x for x in (p.get('meta'), topic_when(p, today)) if x)) for p in rows)
+        rows.sort(key=lambda p: (0, p['due']) if topic_dated(p) else (1, plain(p).lower()))
+        groups = {}
+        for p in rows:
+            g = datetime.date.fromisoformat(p['due']).strftime('%B %Y') if topic_dated(p) else 'Rolling, or no date posted yet'
+            groups.setdefault(g, []).append(p)
+        lists = ''.join('<h2>%s</h2><ol class="topic-list">%s</ol>' % (g, ''.join('<li><h3>%s</h3><p>%s</p></li>' % (
+            p['name'], ' · '.join(x for x in (p.get('meta'), topic_when(p, today)) if x)) for p in ps)) for g, ps in groups.items())
+        paid = sum(1 for p in rows if p.get('paid') is True or p.get('cost') == 'funded')
+        nxt = next((p for p in rows if topic_dated(p) and not p.get('event')), None)
+        lead = '%d opportunities, soonest deadline first.' % len(rows)
+        if paid == len(rows):
+            lead += ' All of them are paid or fully funded.'
+        elif paid:
+            lead += ' %d are paid or fully funded.' % paid
+        if nxt:
+            d = datetime.date.fromisoformat(nxt['due'])
+            lead += ' The next deadline is %s, %s %d, %d%s.' % (nxt.get('short') or plain(nxt), d.strftime('%B'), d.day, d.year,
+                                                              ' (estimated)' if nxt['status'] == 'estimate' else '')
+        link = 'programs.html?type=%s' % ftype if ftype else 'programs.html'
         others = ' · '.join('<a href="%s">%s</a>' % (f, t) for f, t, *_ in TOPICS if f != fname)
         main = hero(title, lede, pic, alt, '50% 50%',
                     '<p class="updated"><b>Details change often: always check each program\'s official website for the most accurate, up-to-date information before you apply.</b></p>') + f'''
 <section class="topic" aria-label="{H.escape(title)}">
-  <p class="topic-count">{len(rows)} opportunities, soonest deadlines first. To filter by your year or goal, save them or add them to your calendar, <a href="programs.html?type={ftype}">open them in Opportunities</a>.</p>
-  <ol class="topic-list">{items}</ol>
+  <p class="topic-count">{H.escape(lead)} To filter by your year or goal, save them or add them to your calendar, <a href="{link}">open them in Opportunities</a>.</p>
+  {lists}
   <p class="topic-more">More lists: {others}.</p>
 </section>'''
-        write(fname, page(fname, '%s for college students · Queens College Political Science Pathways' % title,
-                          '%s Listed by deadline for Queens College and CUNY students in any major.' % lede, 'topic-page', main))
+        ld = [{'@type': 'CollectionPage', 'name': stitle, 'url': SITE + fname, 'description': lede,
+               'isPartOf': {'@type': 'WebSite', 'name': 'Queens College Political Science Pathways', 'url': SITE},
+               'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(rows), 'itemListElement': [
+                   {'@type': 'ListItem', 'position': i + 1, 'name': plain(p), 'url': SITE + 'programs.html#' + p['id']}
+                   for i, p in enumerate(rows)]}}]
+        write(fname, page(fname, stitle, '%s Sorted by deadline.' % lede, 'topic-page', main, ld=ld))
 
 
 # ---------------------------------------------------------------- about
@@ -674,7 +796,7 @@ def about_page():
     <a class="btn" href="mailto:mohamed.aljahmi@qc.cuny.edu?subject=Queens%20College%20Political%20Science%20Pathways">Email Mohamed</a>
   </div>
 </section>'''
-    write('about.html', page('about.html', 'About · Queens College Political Science Pathways',
+    write('about.html', page('about.html', seo_title('About'),
                              'About this student-made guide: who made it, how it is checked, and its sources.', 'about-page', main, [], 'about.html'))
 
 
@@ -692,7 +814,7 @@ def site_map():
 def old_links():
     # links to the old single-page site (index.html#g-phd, #gp-truman-scholarship) open the new page
     ids = set(re.findall(r'\sid="([a-z][\w-]*)"', SRC)) | {'home', 'grad', 'law', 'opportunities', 'about'}
-    m = {i: LINKS[i] for i in sorted(ids) if i in LINKS and LINKS[i] != 'index.html'}
+    m = {i: LINKS[i] for i in sorted(ids) if i in LINKS and LINKS[i] not in ('index.html', './')}
     js = ('// Generated by tools/build_site.py. Old links to the single-page site (index.html#id) open the new page.\n'
           '(function(){\n'
           '  var L = ' + json.dumps(m, separators=(',', ':')) + ', A = ' + json.dumps(ALIASES, separators=(',', ':')) + ';\n'
@@ -715,8 +837,8 @@ def search_index():
         except ValueError:
             return ''
     pages = [
-        ('index.html#path', 'Your year-by-year path', 'Pick your goal and year: what to do, how to do it and what to apply to', None),
-        ('index.html#quiz', 'Not sure where to start? Take the quiz', 'Eight quick questions point you to a path that fits', None),
+        ('./#path', 'Your year-by-year path', 'Pick your goal and year: what to do, how to do it and what to apply to', None),
+        ('./#quiz', 'Not sure where to start? Take the quiz', 'Eight quick questions point you to a path that fits', None),
         ('grad.html', 'Graduate school', 'PhD, predoc, MPP, MPA and MA, and the plan for each year', None),
         ('grad.html#g-phd-about', 'The PhD', 'What a political science PhD is and who it fits', 'g-phd-about'),
         ('grad.html#g-predoc-about', 'Predocs', 'Paid research jobs before a PhD', 'g-predoc-about'),
@@ -738,9 +860,20 @@ def search_index():
           + json.dumps(out, ensure_ascii=False) + ';\n')
 
 
+def home_date():
+    import datetime
+    d = datetime.date.fromisoformat(UPDATED)
+    q = os.path.join(HERE, 'index.html')
+    t = open(q, encoding='utf-8', newline='').read()
+    n = re.sub(r'<span data-updated>[^<]*</span>', '<span data-updated>last updated %s %d, %d</span>' % (d.strftime('%B'), d.day, d.year), t)
+    if n != t:
+        open(q, 'w', encoding='utf-8', newline='').write(n)
+
+
 def sitemap():
-    pages = sorted(f for f in os.listdir(HERE) if f.endswith('.html') and not f.startswith(('_', 'google')) and f != 'index.html')
-    urls = ''.join('  <url><loc>%s</loc></url>\n' % (SITE + f) for f in [''] + pages)
+    pages = sorted(f for f in os.listdir(HERE) if f.endswith('.html') and not f.startswith(('_', 'google'))
+                   and f not in ('index.html', 'guide-jobs.html'))
+    urls = ''.join('  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (SITE + f, UPDATED) for f in [''] + pages)
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
 
 
@@ -757,6 +890,7 @@ if __name__ == '__main__':
     guides_pages()
     programs_page()
     topic_pages()
+    home_date()
     jobs_page()
     about_page()
     old_links()

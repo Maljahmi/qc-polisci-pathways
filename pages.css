@@ -221,7 +221,9 @@
 .p-copied a { color: inherit; text-decoration: underline; }
 .topic { max-width: 860px; margin: 0 auto; padding: 48px 20px 64px; }
 .topic-count, .topic-more { font-size: var(--t-small); }
-.topic-list { list-style: none; padding: 0; margin: 24px 0; }
+.topic h2 { margin: 48px 0 0; font-size: var(--t-head); }
+.topic-list { list-style: none; padding: 0; margin: 16px 0 24px; }
+.p-list:empty { min-height: 100vh; }
 .topic-list li { padding: 16px 0; border-top: 1px solid var(--line, #ddd); }
 .topic-list h3 { margin: 0 0 4px; font-size: var(--t-body); }
 .topic-list p { margin: 0; font-size: var(--t-small); color: var(--muted); }

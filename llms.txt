@@ -1,0 +1,27 @@
+# Queens College Political Science Pathways
+
+> A student-made guide (not an official Queens College or CUNY publication) to graduate school, law school and jobs for political science students and students in any major at Queens College (CUNY). It lists internships, fellowships, scholarships, summer research programs and pre-law pipeline programs, each linked to its official page. Deadlines are checked weekly; confirm every date on the program's official site before applying.
+
+## Opportunity lists
+- [Political science internships](https://maljahmi.github.io/qc-polisci-pathways/political-science-internships.html): summer, fall and spring internships in government, law, policy, politics and journalism
+- [Paid summer internships](https://maljahmi.github.io/qc-polisci-pathways/paid-summer-internships.html): paid or fully funded summer internships
+- [Pre-law pipeline programs](https://maljahmi.github.io/qc-polisci-pathways/pre-law-pipeline-programs.html): LSAT preparation, mentoring and application help before law school
+- [Fellowships and scholarships](https://maljahmi.github.io/qc-polisci-pathways/fellowships-scholarships.html)
+- [Summer research programs](https://maljahmi.github.io/qc-polisci-pathways/summer-research-programs.html)
+- [Deadlines by month](https://maljahmi.github.io/qc-polisci-pathways/application-deadlines.html)
+- [All opportunities, searchable](https://maljahmi.github.io/qc-polisci-pathways/programs.html)
+
+## Paths
+- [What you can do with a political science degree: jobs and pay](https://maljahmi.github.io/qc-polisci-pathways/jobs.html)
+- [Graduate school: PhD, predoc, MPP, MPA and MA](https://maljahmi.github.io/qc-polisci-pathways/grad.html)
+- [Law school and pre-law](https://maljahmi.github.io/qc-polisci-pathways/law.html)
+
+## Guides
+- [All guides](https://maljahmi.github.io/qc-polisci-pathways/guides.html)
+- [LSAT dates, costs and fee waivers](https://maljahmi.github.io/qc-polisci-pathways/guide-lsat.html)
+- [Applying to political science PhD programs](https://maljahmi.github.io/qc-polisci-pathways/guide-applying.html)
+- [Scholarships and funding](https://maljahmi.github.io/qc-polisci-pathways/guide-scholarships.html)
+- [Queens College and CUNY pre-law resources](https://maljahmi.github.io/qc-polisci-pathways/guide-qc-prelaw.html)
+
+## About
+- [About this guide](https://maljahmi.github.io/qc-polisci-pathways/about.html)
