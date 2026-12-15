@@ -253,6 +253,7 @@ def extract_sheet(src, marker):
 
 def main():
     src = open(SRC, encoding='utf-8').read()
+    src = re.sub(r'</?qc\b[^>]*>', '', src)  # <qc> tags only mark text for the general edition
     os.makedirs(OUT, exist_ok=True)
     docs = [
         ('<div class="sheet" data-paper="resume">', 'Sample_Resume_Alex_Rivera', 'Sample one-page résumé (fictional student)'),

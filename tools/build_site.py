@@ -14,6 +14,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = ROOT  # pages are written to the site's root
 SRC = open(os.path.join(ROOT, 'classic', 'index.html'), encoding='utf-8').read()
+SRC = re.sub(r'</?qc\b[^>]*>', '', SRC)  # <qc> tags mark Queens College-only text for the general edition; this site keeps the text
 DATA = open(os.path.join(ROOT, 'data.js'), encoding='utf-8').read()
 a = DATA.index('window.PROGRAMS = ') + len('window.PROGRAMS = ')
 PROGRAMS, _ = json.JSONDecoder().raw_decode(DATA[a:])

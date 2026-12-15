@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-12-07";
+window.UPDATED = "2026-12-14";
 
 window.PROGRAMS = [
  {
@@ -939,6 +939,10 @@ window.PROGRAMS = [
    [
     "Last",
     "Closed Mar 8–9, 2026"
+   ],
+   [
+    "Who",
+    "You must be enrolled in a degree program in fall 2027; spring or summer 2027 graduates need proof of graduate school enrollment"
    ]
   ]
  },
@@ -3357,12 +3361,12 @@ window.PROGRAMS = [
   ],
   "paid": null,
   "allOpen": false,
-  "whenB": "Jan 16",
-  "whenS": "last cycle",
-  "due": "",
-  "status": "last",
-  "dueMD": "01-16",
-  "opens": "Dec (last cycle)",
+  "whenB": "Jan 17",
+  "whenS": "2027 · summer",
+  "due": "2027-01-17",
+  "status": "confirmed",
+  "dueMD": "01-17",
+  "opens": "Dec 2026",
   "opensMD": "12-01",
   "meta": "College Division · 8 weeks in NYC: a judicial internship, then an LSAT boot camp",
   "body": "A 4-week judicial internship plus 4 weeks of LSAT prep.",
@@ -3370,7 +3374,7 @@ window.PROGRAMS = [
   "facts": [
    [
     "Who",
-    "Juniors and seniors taking the LSAT in the fall"
+    "Juniors and seniors who commit to taking the LSAT in fall 2027"
    ],
    [
     "Cost",
@@ -7367,11 +7371,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Dec 13",
-  "whenS": "2026 · summer 2027",
-  "due": "2026-12-13",
-  "status": "confirmed",
+  "whenS": "last cycle · summer 2027 round closed",
+  "due": "",
+  "status": "last",
   "dueMD": "12-13",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Capitol Hill, government agencies or public-service groups in D.C. · May–August",
   "body": "A paid summer placement in Washington for Arab American students, run by the National Network for Arab American Communities.",
@@ -7916,11 +7920,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Rolling",
-  "whenS": "opens Dec 14, 2026; summer institute June 14–20, 2027",
+  "whenS": "open now; summer institute June 14–20, 2027",
   "due": "",
   "status": "none",
   "dueMD": "",
-  "opens": "Dec 14",
+  "opens": "Open now",
   "opensMD": "12-14",
   "meta": "State and local governments across the US · 2 years from late June 2027",
   "body": "Places recent graduates in full-time data, budget and program jobs in state and local government, starting with a summer institute.",
@@ -9747,13 +9751,13 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Feb 20",
-  "whenS": "last cycle · 2027 date not posted",
-  "due": "",
-  "status": "last",
-  "dueMD": "02-20",
-  "opens": "",
-  "opensMD": "",
+  "whenB": "Feb 22",
+  "whenS": "2027 · summer; open now",
+  "due": "2027-02-22",
+  "status": "confirmed",
+  "dueMD": "02-22",
+  "opens": "Dec 1, 2026",
+  "opensMD": "12-01",
   "meta": "Orange County, Calif. · about 2½ weeks in summer",
   "body": "A summer fellowship in political philosophy and American statesmanship at the Claremont Institute.",
   "warn": "",
@@ -10290,10 +10294,10 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "~Feb 26",
-  "whenS": "est. · opens Dec 16",
+  "whenB": "Feb 26",
+  "whenS": "2027 · opens Dec 16",
   "due": "2027-02-26",
-  "status": "estimate",
+  "status": "confirmed",
   "dueMD": "02-26",
   "opens": "Dec 16",
   "opensMD": "12-16",
@@ -10311,7 +10315,7 @@ window.PROGRAMS = [
    ],
    [
     "Apply",
-    "Application form, a one- to two-page statement of interest, a résumé and an unofficial transcript; no letters. BU's page says Feb 26, 2026, which looks like a typo for 2027"
+    "Application form, a one- to two-page statement of interest, a résumé and an unofficial transcript; no letters"
    ]
   ]
  },
@@ -10563,13 +10567,13 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "cost": "free",
-  "whenB": "Mar 15",
-  "whenS": "last cycle · opens late January",
-  "due": "",
-  "status": "last",
-  "dueMD": "03-15",
-  "opens": "Late January",
-  "opensMD": "01-26",
+  "whenB": "~Mar 19",
+  "whenS": "2027 · tentative; opens Jan 25",
+  "due": "2027-03-19",
+  "status": "estimate",
+  "dueMD": "03-19",
+  "opens": "Jan 25, 2027",
+  "opensMD": "01-25",
   "meta": "Online · 11 weeks of evening LSAT classes, June to mid-August",
   "body": "A free online LSAT course from the University of Minnesota Law School, three evenings a week, with admissions and career sessions. A second track offers only the admissions and career sessions.",
   "warn": "",
@@ -12701,11 +12705,11 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "cost": "free",
-  "whenB": "Dec 9",
-  "whenS": "2026 · next talk, 1 p.m. (Thomas Bollyky on global health)",
-  "due": "2026-12-09",
+  "whenB": "TBA",
+  "whenS": "next talk not posted yet",
+  "due": "",
   "event": true,
-  "status": "confirmed",
+  "status": "none",
   "dueMD": "12-09",
   "opens": "",
   "opensMD": "",
@@ -12834,8 +12838,8 @@ window.PROGRAMS = [
   ],
   "paid": null,
   "allOpen": false,
-  "whenB": "April",
-  "whenS": "call for papers usually closes in late January",
+  "whenB": "Apr 9–10",
+  "whenS": "2027 conference; the call for papers usually closes in late January",
   "due": "",
   "status": "none",
   "dueMD": "01-31",
@@ -14020,12 +14024,12 @@ window.PROGRAMS = [
   ],
   "paid": null,
   "allOpen": false,
-  "whenB": "Dec 9",
-  "whenS": "2026 · online info session, noon; campus tour Jan 19; open house Feb 9",
-  "due": "2026-12-09",
+  "whenB": "Jan 19",
+  "whenS": "2027 · campus tour, 4 p.m.; open house Feb 9, 5:30 p.m.",
+  "due": "2027-01-19",
   "event": true,
   "status": "confirmed",
-  "dueMD": "12-09",
+  "dueMD": "01-19",
   "opens": "",
   "opensMD": "",
   "meta": "Online and at Baruch College, Manhattan",
@@ -14034,7 +14038,7 @@ window.PROGRAMS = [
   "facts": [
    [
     "More dates",
-    "Online info sessions Dec 9, 2026 and Mar 16 and June 9, 2027 (noon); open houses Feb 9, 2027 (in person, 5:30 p.m.) and May 11, 2027 (online, noon); and a virtual walk-in hour every Thursday at noon"
+    "Open houses Feb 9, 2027 (in person, 5:30 p.m.) and May 11, 2027 (online, noon); online info sessions Mar 16 and June 9, 2027 (noon); and a virtual walk-in hour every Thursday at noon"
    ],
    [
     "How to sign up",
@@ -14135,12 +14139,12 @@ window.PROGRAMS = [
   ],
   "paid": null,
   "allOpen": false,
-  "whenB": "Dec 8",
-  "whenS": "2026 · 5:30–7 p.m., online; in person Dec 14 in Brooklyn",
-  "due": "2026-12-08",
+  "whenB": "Dec 17",
+  "whenS": "2026 · 2:30–4 p.m., 1 Centre St. and online; also Jan 7 and Jan 13",
+  "due": "2026-12-17",
   "event": true,
   "status": "confirmed",
-  "dueMD": "12-08",
+  "dueMD": "12-17",
   "opens": "",
   "opensMD": "",
   "meta": "Online (Microsoft Teams) · several times a year",
@@ -14340,11 +14344,11 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "cost": "free",
-  "whenB": "Dec 9",
-  "whenS": "2026 · next talk, 6 p.m.",
-  "due": "2026-12-09",
+  "whenB": "TBA",
+  "whenS": "next talk not posted yet",
+  "due": "",
   "event": true,
-  "status": "confirmed",
+  "status": "none",
   "dueMD": "12-09",
   "opens": "",
   "opensMD": "",
@@ -14381,11 +14385,11 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "cost": "free",
-  "whenB": "Dec 9",
-  "whenS": "2026 · Culture and Representation in America: The Impact of CETA, 6:30 p.m.",
-  "due": "2026-12-09",
+  "whenB": "TBA",
+  "whenS": "next talk not posted yet",
+  "due": "",
   "event": true,
-  "status": "confirmed",
+  "status": "none",
   "dueMD": "12-09",
   "opens": "",
   "opensMD": "",
@@ -16983,6 +16987,189 @@ window.PROGRAMS = [
    [
     "How to apply",
     "On Handshake through your college: search the jobs for MTA"
+   ]
+  ]
+ },
+ {
+  "id": "gp-crfb-internships",
+  "name": "<a href=\"https://www.crfb.org/jobs/internship\">Committee for a Responsible Federal Budget Internships</a>",
+  "url": "https://www.crfb.org/jobs/internship",
+  "short": "CRFB internships",
+  "types": [
+   "spring-internship",
+   "fall-internship",
+   "summer-internship",
+   "politics"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Rolling",
+  "whenS": "spring 2027 open now; fall, spring and summer terms",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, DC (hybrid) · one semester, full or part time",
+  "body": "Paid internships at a nonpartisan federal budget think tank, on its legislative or communications team.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "$18.50 an hour"
+   ],
+   [
+    "Who",
+    "Undergraduate and graduate students and recent graduates; you must already be eligible to work in the U.S."
+   ],
+   [
+    "Apply",
+    "Email a résumé, cover letter, the hours you can work and your term to internship@crfb.org"
+   ]
+  ]
+ },
+ {
+  "id": "gp-opc-foundation-scholar-awards",
+  "name": "<a href=\"https://www.overseaspressclubfoundation.org/apply\">Overseas Press Club Foundation Scholar Awards</a>",
+  "url": "https://www.overseaspressclubfoundation.org/apply",
+  "short": "OPC Foundation awards",
+  "types": [
+   "fellowship",
+   "journalism",
+   "international"
+  ],
+  "years": [
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Nov 15",
+  "whenS": "last cycle · next round about fall 2027",
+  "due": "",
+  "status": "last",
+  "dueMD": "11-15",
+  "opens": "",
+  "opensMD": "",
+  "meta": "New York City awards event in the spring · a scholarship or a news bureau fellowship",
+  "body": "Awards for students who want to become foreign correspondents, from the New York foundation of the Overseas Press Club. Winners get a $3,000 scholarship or a $4,000 fellowship in an overseas news bureau.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$3,000 scholarship for independent work or a $4,000 fellowship in a news bureau"
+   ],
+   [
+    "Who",
+    "Undergraduate and graduate students at North American colleges, of any nationality, enrolled at the deadline"
+   ],
+   [
+    "Apply",
+    "One document with a cover letter, résumé and a work sample"
+   ]
+  ]
+ },
+ {
+  "id": "gp-ncusar-dc-summer-internship",
+  "name": "<a href=\"https://ncusar.org/programs/internship-opportunities\">National Council on U.S.-Arab Relations Summer Internship</a>",
+  "url": "https://ncusar.org/programs/internship-opportunities",
+  "short": "NCUSAR summer internship",
+  "types": [
+   "summer-internship",
+   "international"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma",
+   "mpp"
+  ],
+  "paid": false,
+  "allOpen": false,
+  "whenB": "Feb 15",
+  "whenS": "last cycle · summer",
+  "due": "",
+  "status": "last",
+  "dueMD": "02-15",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, DC · 8 weeks, June to July, 35–40 hours a week",
+  "body": "An eight-week placement with a Washington organization that works on the Arab world, plus seminars twice a week on Arab-U.S. relations and visits to government offices.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "The internship is unpaid; you get a $1,000 fellowship stipend when you finish. There is a $25 application fee"
+   ],
+   [
+    "Who",
+    "Undergraduate and graduate students and recent graduates"
+   ],
+   [
+    "Apply",
+    "Résumé, letter of interest, transcripts and one recommendation letter"
+   ]
+  ]
+ },
+ {
+  "id": "gp-rfk-john-lewis-young-leaders",
+  "name": "<a href=\"https://kennedyhumanrights.org/our-impact/education/john-lewis-young-leaders/become-a-fellow/\">RFK Human Rights John Lewis Young Leaders Fellowship</a>",
+  "url": "https://kennedyhumanrights.org/our-impact/education/john-lewis-young-leaders/become-a-fellow/",
+  "short": "John Lewis Young Leaders",
+  "types": [
+   "fellowship",
+   "politics"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr"
+  ],
+  "degrees": [
+   "jd",
+   "mpp",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "2027–28 cohort · deadline not posted; info sessions through Jan 13",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Remote, plus a retreat in Atlanta (June 10–13, 2027) · August 2027 to May 2028",
+  "body": "A year-long fellowship in human rights organizing for undergraduates, with training, monthly mentoring and a capstone project of your own.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "$2,000 stipend in two payments, plus $1,000 for your capstone; the retreat is paid for"
+   ],
+   [
+    "Who",
+    "Undergraduates at U.S. colleges graduating in May 2028 or later; priority for students at minority-serving institutions and from marginalized communities"
    ]
   ]
  }

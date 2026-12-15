@@ -663,6 +663,7 @@ def main():
     if '--site' in sys.argv:
         SITE = sys.argv[sys.argv.index('--site') + 1].rstrip('/') + '/'
     src = open(os.path.join(ROOT, 'classic', 'index.html'), encoding='utf-8').read()
+    src = re.sub(r'</?qc\b[^>]*>', '', src)  # <qc> tags only mark text for the general edition
     data = open(os.path.join(ROOT, 'data.js'), encoding='utf-8').read()
     a = data.index('window.PROGRAMS = ') + len('window.PROGRAMS = ')
     PROGRAMS.extend(json.loads(data[a:data.index('];', a) + 1]))
