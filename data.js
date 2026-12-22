@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-12-14";
+window.UPDATED = "2026-12-21";
 
 window.PROGRAMS = [
  {
@@ -381,12 +381,12 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "residency": "nyc",
-  "whenB": "~Jan 15",
-  "whenS": "2027 · est.",
-  "due": "2027-01-15",
-  "status": "estimate",
-  "dueMD": "01-15",
-  "opens": "",
+  "whenB": "Jan 18",
+  "whenS": "2027",
+  "due": "2027-01-18",
+  "status": "confirmed",
+  "dueMD": "01-18",
+  "opens": "Open now",
   "opensMD": "",
   "meta": "Summer · part of SYEP",
   "body": "Paid professional summer internships at corporations, nonprofits and government agencies, with 30 hours of pre-employment training.",
@@ -395,10 +395,6 @@ window.PROGRAMS = [
    [
     "Who",
     "High school and college students, ages 16–24"
-   ],
-   [
-    "Last",
-    "Deadline was Jan 16, 2026"
    ],
    [
     "Residency",
@@ -1848,9 +1844,9 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Dec 18",
-  "whenS": "2026",
+  "whenS": "last cycle · summer 2027",
   "due": "2026-12-18",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "12-18",
   "opens": "",
   "opensMD": "",
@@ -1864,7 +1860,7 @@ window.PROGRAMS = [
    ],
    [
     "Pay",
-    "$2,550 plus housing and $200 for transit"
+    "$3,800 for the summer, plus shared housing and $200 for transit"
    ]
   ],
   "short": "APAICS congressional internship"
@@ -1929,14 +1925,14 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Feb 24",
-  "whenS": "last cycle",
-  "due": "",
-  "status": "last",
-  "dueMD": "02-24",
-  "opens": "",
+  "whenB": "Mar 8",
+  "whenS": "2027 · final; early decision Jan 7",
+  "due": "2027-03-08",
+  "status": "confirmed",
+  "dueMD": "03-08",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "DC · 6 weeks · early deadline was Jan 20",
+  "meta": "DC · 6 weeks, June 21–July 30, 2027",
   "body": "Political thought and self-government.",
   "warn": "",
   "facts": [
@@ -5261,12 +5257,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Opens Dec 16",
-  "whenS": "for summer and fall 2027 programs; deadline not posted",
-  "due": "",
-  "status": "none",
-  "dueMD": "01-15",
-  "opens": "Dec 16, 2026",
+  "whenB": "Feb 3",
+  "whenS": "2027 · noon; summer and fall 2027 programs",
+  "due": "2027-02-03",
+  "status": "confirmed",
+  "dueMD": "02-03",
+  "opens": "Open now",
   "opensMD": "12-16",
   "meta": "Study abroad · first-generation students",
   "body": "Study abroad scholarships for students with financial need who have never studied abroad. Most recipients are first-generation college students.",
@@ -6217,11 +6213,11 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "whenB": "Dec 16",
-  "whenS": "2026 · VOICES 2027",
+  "whenS": "last cycle · VOICES 2027",
   "due": "2026-12-16",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "12-16",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Training from late spring, ending at the AAJA convention",
   "body": "The Asian American Journalists Association's student program: months of training, then reporting from its national convention.",
@@ -6814,12 +6810,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Feb 27",
-  "whenS": "last cycle · summer",
-  "due": "",
-  "status": "last",
-  "dueMD": "02-27",
-  "opens": "",
+  "whenB": "Feb 26",
+  "whenS": "2027 · summer; spring postings close Jan 15 or Jan 29",
+  "due": "2027-02-26",
+  "status": "confirmed",
+  "dueMD": "02-26",
+  "opens": "Open now",
   "opensMD": "",
   "meta": "NYC and regional offices, hybrid · summer: 8 weeks full time; part time in fall and spring",
   "body": "Paid work supporting the Attorney General's attorneys and investigators, for example in the Public Integrity Bureau in Manhattan. You can apply to up to three postings.",
@@ -8004,11 +8000,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": true,
   "whenB": "Dec 18",
-  "whenS": "2026 · Aug 2027 start",
+  "whenS": "last cycle · Aug 2027 start",
   "due": "2026-12-18",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "12-18",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Washington, D.C. · 12 months from Aug 30, 2027",
   "body": "A paid year on staff in a congressional office for people committed to Asian American and Pacific Islander communities. Separate from APAICS's internship.",
@@ -8462,11 +8458,11 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Nov 29",
+  "whenB": "Nov 30",
   "whenS": "last cycle · Sept 2027 start",
-  "due": "2026-11-29",
+  "due": "2026-11-30",
   "status": "last",
-  "dueMD": "11-29",
+  "dueMD": "11-30",
   "opens": "",
   "opensMD": "",
   "meta": "Beijing, China · 2-year master's",
@@ -9586,14 +9582,14 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Early 2027",
-  "whenS": "2027 dates not posted yet · early decision comes first",
-  "due": "",
-  "status": "none",
-  "dueMD": "02-24",
-  "opens": "Soon",
+  "whenB": "Mar 8",
+  "whenS": "2027 · final; early decision Jan 7",
+  "due": "2027-03-08",
+  "status": "confirmed",
+  "dueMD": "03-08",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "Washington, D.C. · 5 weeks in summer · up to 16 fellows",
+  "meta": "Washington, D.C. · 6 weeks, June 14–July 23, 2027 · up to 16 fellows",
   "body": "Full-time seminars on grand strategy and U.S. national security in Europe, East Asia and the Middle East, taught by former policymakers.",
   "warn": "",
   "facts": [
@@ -9628,14 +9624,14 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Early 2027",
-  "whenS": "2027 dates not posted yet",
-  "due": "",
-  "status": "none",
-  "dueMD": "",
-  "opens": "Soon",
+  "whenB": "Mar 8",
+  "whenS": "2027 · no early decision",
+  "due": "2027-03-08",
+  "status": "confirmed",
+  "dueMD": "03-08",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "Washington, D.C. · 2 weeks in summer, with a staff ride to Gettysburg",
+  "meta": "Washington, D.C. · 2 weeks, July 24–Aug 7, 2027, with a staff ride to Gettysburg",
   "body": "An intensive course on the theory, practice and control of war, taught with the senior staff of the Institute for the Study of War.",
   "warn": "",
   "facts": [
@@ -9668,14 +9664,14 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Early 2027",
-  "whenS": "2027 dates not posted yet · early decision comes first",
-  "due": "",
-  "status": "none",
-  "dueMD": "",
-  "opens": "Soon",
+  "whenB": "Mar 8",
+  "whenS": "2027 · final; early decision Jan 7",
+  "due": "2027-03-08",
+  "status": "confirmed",
+  "dueMD": "03-08",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "Washington, D.C. · 2 weeks in June",
+  "meta": "Washington, D.C. · 2 weeks, June 1–11, 2027",
   "body": "A two-week seminar on debates within constitutional conservatism, from the Federalist to Lochner, the Warren Court and today's justices, led by Adam J. White of the American Enterprise Institute.",
   "warn": "",
   "facts": [
@@ -12657,12 +12653,12 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "cost": "free",
-  "whenB": "Nov 12",
-  "whenS": "last webinar (North Korea); new dates post through the year",
-  "due": "2026-11-12",
+  "whenB": "Jan 20",
+  "whenS": "2027 · 1 p.m., energy, climate risk and national security; also Jan 27 (Iran) and Feb 11 (China's military)",
+  "due": "2027-01-20",
   "event": true,
-  "status": "last",
-  "dueMD": "11-12",
+  "status": "confirmed",
+  "dueMD": "01-20",
   "opens": "",
   "opensMD": "",
   "meta": "Online · 1 hour",
@@ -14139,12 +14135,12 @@ window.PROGRAMS = [
   ],
   "paid": null,
   "allOpen": false,
-  "whenB": "Dec 17",
-  "whenS": "2026 · 2:30–4 p.m., 1 Centre St. and online; also Jan 7 and Jan 13",
-  "due": "2026-12-17",
+  "whenB": "Jan 7",
+  "whenS": "2027 · 2:30–4 p.m., 1 Centre St. and online; also Jan 13, 5:30–7 p.m., online",
+  "due": "2027-01-07",
   "event": true,
   "status": "confirmed",
-  "dueMD": "12-17",
+  "dueMD": "01-07",
   "opens": "",
   "opensMD": "",
   "meta": "Online (Microsoft Teams) · several times a year",
@@ -15549,7 +15545,7 @@ window.PROGRAMS = [
  },
  {
   "id": "gp-cns-summer-undergraduate-internship",
-  "name": "<a href=\"https://nonproliferation.org/about-2/nonproliferation-internships/\">James Martin Center for Nonproliferation Studies summer undergraduate internship</a>",
+  "name": "<a href=\"https://nonproliferation.org/about-2/nonproliferation-internships/\">James Martin Center for Nonproliferation Studies Summer Undergraduate Fellowship</a>",
   "url": "https://nonproliferation.org/about-2/nonproliferation-internships/",
   "types": [
    "summer-internship",
@@ -15557,7 +15553,8 @@ window.PROGRAMS = [
   ],
   "years": [
    "so",
-   "jr"
+   "jr",
+   "sr"
   ],
   "degrees": [
    "ma",
@@ -15565,28 +15562,28 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "~Feb 28",
-  "whenS": "2027 · the page says to check back; last confirmed Feb 28, 2025",
-  "due": "2027-02-28",
-  "status": "estimate",
-  "dueMD": "02-28",
-  "opens": "",
+  "whenB": "Feb 26",
+  "whenS": "2027 · summer",
+  "due": "2027-02-26",
+  "status": "confirmed",
+  "dueMD": "02-26",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "Monterey, Calif. · June to August",
+  "meta": "Monterey, Calif., in person · 10–12 weeks, early June to late August",
   "body": "A paid summer of nonproliferation research at the Middlebury Institute's James Martin Center; science and engineering majors are welcome too.",
   "warn": "",
   "facts": [
    [
     "Who",
-    "Full-time undergraduates, preferably finishing sophomore year; you must be eligible to work in the U.S."
+    "Full-time undergraduates in any major when you apply, preferably done with sophomore year by the start; students graduating in spring 2027 can apply"
    ],
    [
     "Pay",
-    "Paid at the graduate research assistant rate; you find your own housing"
+    "A proposed stipend of $100 a day, weekends included (about $3,000 a month), if funding is approved; you pay for your own housing"
    ],
    [
     "How to apply",
-    "Online, with a cover letter, CV, transcript, a 2–3 page writing sample and two references"
+    "On Handshake, with a cover letter, résumé or CV, transcript, a 2–3 page writing sample and at least two references"
    ]
   ]
  },
@@ -15912,11 +15909,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Dec 15",
-  "whenS": "2026 · summer 2027 academy",
+  "whenS": "last cycle · summer 2027 academy",
   "due": "2026-12-15",
-  "status": "confirmed",
+  "status": "last",
   "dueMD": "12-15",
-  "opens": "Open now",
+  "opens": "",
   "opensMD": "",
   "meta": "Washington, D.C., then the University of Washington in Seattle · three weeks (June 14 to July 3, 2027)",
   "body": "A free three-week public policy program for juniors who are thinking about a career in public service and a master's in public policy or administration. It starts in Washington, D.C. and moves to the University of Washington's Evans School in Seattle.",
@@ -17106,14 +17103,14 @@ window.PROGRAMS = [
   ],
   "paid": false,
   "allOpen": false,
-  "whenB": "Feb 15",
-  "whenS": "last cycle · summer",
-  "due": "",
-  "status": "last",
-  "dueMD": "02-15",
+  "whenB": "Feb 12",
+  "whenS": "2027 · summer",
+  "due": "2027-02-12",
+  "status": "confirmed",
+  "dueMD": "02-12",
   "opens": "",
   "opensMD": "",
-  "meta": "Washington, DC · 8 weeks, June to July, 35–40 hours a week",
+  "meta": "Washington, DC · 8 weeks, May 31–July 23, 2027, 35–40 hours a week",
   "body": "An eight-week placement with a Washington organization that works on the Arab world, plus seminars twice a week on Arab-U.S. relations and visits to government offices.",
   "warn": "",
   "facts": [
@@ -17170,6 +17167,288 @@ window.PROGRAMS = [
    [
     "Who",
     "Undergraduates at U.S. colleges graduating in May 2028 or later; priority for students at minority-serving institutions and from marginalized communities"
+   ]
+  ]
+ },
+ {
+  "id": "gp-fcnl-program-assistant-fellowship",
+  "name": "<a href=\"https://www.fcnl.org/act/young-adult-advocates/program-assistant-fellowship\">Friends Committee on National Legislation Program Assistant Fellowship</a>",
+  "url": "https://www.fcnl.org/act/young-adult-advocates/program-assistant-fellowship",
+  "short": "FCNL Program Assistant",
+  "types": [
+   "fellowship",
+   "after",
+   "politics"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 4",
+  "whenS": "2027 · 5 p.m.",
+  "due": "2027-01-04",
+  "status": "confirmed",
+  "dueMD": "01-04",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C., hybrid · 11 months, September 2027–July 2028",
+  "body": "A full-time year on staff at a nonpartisan Quaker lobby. You work with its lobbyists on one or more issues, such as justice reform and elections, Middle East policy, or economic justice.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "People early in their careers with about a year of experience in advocacy, organizing, policy or volunteer service (no more than two years preferred); no degree required. You must be able to work in the U.S. without sponsorship"
+   ],
+   [
+    "Pay",
+    "$24.85 an hour for 37.5 hours a week, paid health insurance and help with moving costs; housing isn't included"
+   ],
+   [
+    "Apply",
+    "A cover letter that answers the application questions, and a résumé"
+   ]
+  ]
+ },
+ {
+  "id": "gp-washington-institute-summer-internship",
+  "name": "<a href=\"https://www.washingtoninstitute.org/about/employment-opportunities\">Washington Institute for Near East Policy Summer Internship</a>",
+  "url": "https://www.washingtoninstitute.org/about/employment-opportunities",
+  "short": "Washington Institute internship",
+  "types": [
+   "summer-internship",
+   "international"
+  ],
+  "years": [
+   "so",
+   "jr"
+  ],
+  "degrees": [
+   "ma",
+   "mpp",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 15",
+  "whenS": "2027 · summer",
+  "due": "2027-02-15",
+  "status": "confirmed",
+  "dueMD": "02-15",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C., in person · 8 weeks, June to August",
+  "body": "A paid summer supporting research, publications and events at a think tank on U.S. policy in the Middle East. Interns join a program such as counterterrorism, energy, or Arab-Israel relations.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Rising juniors and seniors interested in the Middle East and U.S. foreign policy; languages such as Arabic, Farsi, Hebrew or Turkish help but aren't required"
+   ],
+   [
+    "Pay",
+    "Paid (amount not posted)"
+   ],
+   [
+    "AI",
+    "The institute says it uses software to detect AI use in applications"
+   ]
+  ]
+ },
+ {
+  "id": "gp-washington-institute-research-assistant",
+  "name": "<a href=\"https://www.washingtoninstitute.org/about/employment-opportunities\">Washington Institute for Near East Policy Research Assistants</a>",
+  "url": "https://www.washingtoninstitute.org/about/employment-opportunities",
+  "short": "Washington Institute research assistants",
+  "types": [
+   "after",
+   "international"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma",
+   "mpp",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Mar 1",
+  "whenS": "2027 · late summer 2027 start",
+  "due": "2027-03-01",
+  "status": "confirmed",
+  "dueMD": "03-01",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C., in person · 1 year, full time",
+  "body": "A year of research support for senior fellows at a think tank on U.S. policy in the Middle East, with professional development. The 2027–28 openings include Turkey, Arab politics, counterterrorism, Arab-Israel relations and great power competition.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Recent bachelor's graduates with an interest and background in the Middle East and U.S. foreign policy; some openings prefer a language"
+   ],
+   [
+    "Pay",
+    "Paid, with benefits (amount not posted)"
+   ],
+   [
+    "AI",
+    "The institute says it uses software to detect AI use in applications"
+   ]
+  ]
+ },
+ {
+  "id": "gp-us-asia-institute-internship",
+  "name": "<a href=\"https://www.usasiainstitute.org/workwithus\">US-Asia Institute Internship</a>",
+  "url": "https://www.usasiainstitute.org/workwithus",
+  "short": "US-Asia Institute internship",
+  "types": [
+   "summer-internship",
+   "fall-internship",
+   "spring-internship",
+   "international"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma",
+   "mpp"
+  ],
+  "paid": false,
+  "allOpen": true,
+  "whenB": "Mar 1",
+  "whenS": "2027 · summer, reviewed as they arrive; fall June 15, spring Nov 1",
+  "due": "2027-03-01",
+  "status": "confirmed",
+  "dueMD": "03-01",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C., in person · 2–3 months; a May 24, 2027 start is preferred for summer",
+  "body": "Help run Capitol Hill briefings and congressional staff trips to Asia, and attend hearings and think tank events. The institute takes two to four interns a term.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Undergraduates, recent graduates and graduate students interested in U.S.-Asia relations; international students are encouraged to apply and arrange their own visas"
+   ],
+   [
+    "Pay",
+    "Unpaid"
+   ],
+   [
+    "Apply",
+    "One PDF with a résumé, cover letter, transcript and a writing sample of up to two pages"
+   ]
+  ]
+ },
+ {
+  "id": "gp-fpri-internships",
+  "name": "<a href=\"https://www.fpri.org/about/internships/\">Foreign Policy Research Institute internships</a>",
+  "url": "https://www.fpri.org/about/internships/",
+  "short": "FPRI internships",
+  "types": [
+   "summer-internship",
+   "fall-internship",
+   "spring-internship",
+   "international"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma",
+   "mpp",
+   "phd"
+  ],
+  "paid": null,
+  "allOpen": true,
+  "whenB": "Opens Feb 8",
+  "whenS": "2027 · summer; closing date not posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "02-28",
+  "opens": "Feb 8, 2027",
+  "opensMD": "02-08",
+  "meta": "Philadelphia or remote · summer: June to August",
+  "body": "Internships at a foreign policy think tank in research (Eurasia, Asia, national security), editing and communications. Each intern works with a scholar or staff member.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students; you don't need to be a U.S. citizen, but the institute doesn't sponsor visas"
+   ],
+   [
+    "Pay",
+    "Only a limited number of stipends, given by financial need after you're selected"
+   ],
+   [
+    "Apply",
+    "One PDF with a cover letter and résumé, plus a 3–5 page writing sample for research and editorial roles"
+   ]
+  ]
+ },
+ {
+  "id": "gp-cei-internships",
+  "name": "<a href=\"https://cei.org/internships/\">Competitive Enterprise Institute internships</a>",
+  "url": "https://cei.org/internships/",
+  "short": "CEI internships",
+  "types": [
+   "summer-internship",
+   "fall-internship",
+   "spring-internship",
+   "politics"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "~Apr 15",
+  "whenS": "2027 · summer; fall Aug 15, spring Dec 15 (the page gives no year)",
+  "due": "2027-04-15",
+  "status": "estimate",
+  "dueMD": "04-15",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, D.C. · full or part time, about May to August for summer",
+  "body": "Research and communications internships at a libertarian think tank that works on regulation, energy, technology and finance.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students and recent graduates with strong research and writing skills and an interest in limited government"
+   ],
+   [
+    "Pay",
+    "$500 a week"
+   ],
+   [
+    "Apply",
+    "CEI suggests applying through the <a href=\"https://standtogetherfellowships.org/koch-internship-program/\">Koch Internship Program</a>; you can also email a résumé as a PDF"
    ]
   ]
  }

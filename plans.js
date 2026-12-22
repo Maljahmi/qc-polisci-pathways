@@ -309,7 +309,7 @@ window.PLANS = {
      "items": [
       "<a href=\"programs.html#gp-ppia-junior-summer-institute\">PPIA JSI</a>",
       "<a href=\"programs.html#gp-ny-state-senate-session\">Senate</a> or <a href=\"programs.html#gp-ny-state-assembly-session\">Assembly</a> session internship",
-      "Congressional internships: <a href=\"programs.html#gp-cbcf-congressional-internship\">CBCF</a>, <a href=\"programs.html#gp-chci-congressional-internship\">CHCI</a>, <a href=\"programs.html#gp-apaics-congressional-internship\">APAICS</a> (Dec 18)",
+      "Congressional internships: <a href=\"programs.html#gp-cbcf-congressional-internship\">CBCF</a>, <a href=\"programs.html#gp-chci-congressional-internship\">CHCI</a>, <a href=\"programs.html#gp-apaics-congressional-internship\">APAICS</a>",
       "<a href=\"programs.html#gp-truman-scholarship\">Truman</a>"
      ]
     },
