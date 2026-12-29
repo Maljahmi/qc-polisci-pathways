@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-12-21";
+window.UPDATED = "2026-12-28";
 
 window.PROGRAMS = [
  {
@@ -295,13 +295,13 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Spring '27",
-  "whenS": "updates then",
+  "whenB": "Opens Jan 11",
+  "whenS": "2027 · summer; closing date not posted",
   "due": "",
   "status": "none",
   "dueMD": "",
-  "opens": "Spring",
-  "opensMD": "",
+  "opens": "Jan 11, 2027",
+  "opensMD": "01-11",
   "meta": "Summer · early July to mid August · 8 weeks",
   "body": "QC leads the Community and Social Services hub, which places students in mission-driven organizations. Political science is named as a good fit.",
   "warn": "",
@@ -313,6 +313,10 @@ window.PROGRAMS = [
    [
     "Pay",
     "$20 an hour, 19 hours a week"
+   ],
+   [
+    "Apply",
+    "Fill out the interest form on the QC page to get the application link by email"
    ]
   ]
  },
@@ -470,12 +474,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Dec 2026",
-  "whenS": "application opens",
-  "due": "",
-  "status": "none",
-  "dueMD": "",
-  "opens": "Dec",
+  "whenB": "~Jan 15",
+  "whenS": "2027 · open now; the page says \"January 15th 2025,\" likely a typo",
+  "due": "2027-01-15",
+  "status": "estimate",
+  "dueMD": "01-15",
+  "opens": "Open now",
   "opensMD": "12-01",
   "meta": "NYC office · 10 weeks, June to August",
   "body": "Paid, full-time philanthropy internship built for students who couldn't afford an unpaid one.",
@@ -685,8 +689,8 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Oct–Nov",
-  "whenS": "winter/spring posts",
+  "whenB": "Watch",
+  "whenS": "spring 2027 is closed; undergraduate summer roles aren't posted yet",
   "due": "",
   "status": "none",
   "dueMD": "",
@@ -828,43 +832,6 @@ window.PROGRAMS = [
    [
     "Pay",
     "$18 an hour, 20 hours a week, in office at least 2 days"
-   ]
-  ]
- },
- {
-  "id": "gp-mdrc-gueron-scholars-internship",
-  "name": "<a href=\"https://www.mdrc.org/about/careers/gueron-scholars-program/undergraduate-internship\">MDRC Gueron Scholars Internship</a>",
-  "url": "https://www.mdrc.org/about/careers/gueron-scholars-program/undergraduate-internship",
-  "types": [
-   "summer-internship"
-  ],
-  "years": [
-   "jr"
-  ],
-  "degrees": [
-   "phd",
-   "mpp"
-  ],
-  "paid": true,
-  "allOpen": false,
-  "whenB": "Summer",
-  "whenS": "2026 closed",
-  "due": "",
-  "status": "last",
-  "dueMD": "",
-  "opens": "",
-  "opensMD": "",
-  "meta": "NYC · 8 weeks in summer",
-  "body": "Social policy evaluation research at one of the country's largest program-evaluation organizations.",
-  "warn": "",
-  "facts": [
-   [
-    "Who",
-    "Rising seniors"
-   ],
-   [
-    "Pay",
-    "Paid"
    ]
   ]
  },
@@ -1308,6 +1275,10 @@ window.PROGRAMS = [
    [
     "You get",
     "Stipend, travel, housing, meal subsidy"
+   ],
+   [
+    "Political science",
+    "MIT's <a href=\"https://globaldiversitylab.mit.edu/summer-research-internship/\">Global Diversity Lab</a> hosts summer interns through this same application"
    ]
   ],
   "short": "MIT MSRP / Pathways"
@@ -1558,12 +1529,12 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Mar 7",
-  "whenS": "last cycle",
-  "due": "",
-  "status": "last",
+  "whenS": "2027 · May 16–29; opens Jan 4",
+  "due": "2027-03-07",
+  "status": "confirmed",
   "dueMD": "03-07",
-  "opens": "",
-  "opensMD": "",
+  "opens": "Jan 4, 2027",
+  "opensMD": "01-04",
   "meta": "WashU · 2 weeks",
   "body": "A free intro to political science research for students with no research experience yet.",
   "warn": "",
@@ -5343,7 +5314,7 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": false,
   "whenB": "Oct 30",
-  "whenS": "last cycle · next session's date not posted",
+  "whenS": "last cycle · 2027 closed; the 2028 application posts in fall 2027",
   "due": "",
   "status": "last",
   "dueMD": "10-30",
@@ -5751,12 +5722,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "Late 2026",
-  "whenS": "opens then · June 2027 start",
+  "whenB": "Late 2027",
+  "whenS": "closed for June 2027; reopens then",
   "due": "",
   "status": "none",
   "dueMD": "",
-  "opens": "Late 2026",
+  "opens": "Late 2027",
   "opensMD": "",
   "meta": "New York, with a few spots in D.C. and San Francisco · 1 year from June",
   "body": "A yearlong paid newsroom job for early-career reporters, editors and visual journalists, about 30 a year. It replaced the Times' summer internship.",
@@ -6089,12 +6060,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Late 2026",
-  "whenS": "opens then · 2027–2029 class",
-  "due": "",
-  "status": "none",
-  "dueMD": "",
-  "opens": "Late 2026",
+  "whenB": "Jan 31",
+  "whenS": "2027 · 2027–2029 class",
+  "due": "2027-01-31",
+  "status": "confirmed",
+  "dueMD": "01-31",
+  "opens": "Open now",
   "opensMD": "",
   "meta": "Rosslyn, Va., in person · 2 years from September",
   "body": "A paid two-year fellowship: classes plus reporting on Congress and national politics for the institute's newsroom. Journalism experience isn't required.",
@@ -6937,12 +6908,12 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": true,
-  "whenB": "March",
-  "whenS": "2027 · opens in December",
-  "due": "",
-  "status": "none",
-  "dueMD": "03-21",
-  "opens": "Dec 2026",
+  "whenB": "Mar 23",
+  "whenS": "2027 · policy track; the media, law and film pages just say March",
+  "due": "2027-03-23",
+  "status": "confirmed",
+  "dueMD": "03-23",
+  "opens": "Open now",
   "opensMD": "12-01",
   "meta": "Policy, media, law and film tracks · decisions in July",
   "body": "Merit scholarships for Muslim students in political science, international relations, public policy, journalism and law. The law track takes seniors heading to law school.",
@@ -6987,11 +6958,11 @@ window.PROGRAMS = [
   "paid": true,
   "allOpen": true,
   "whenB": "Mar 21",
-  "whenS": "last cycle · opens in winter",
+  "whenS": "last cycle · application open now; no 2027 deadline posted",
   "due": "",
   "status": "last",
   "dueMD": "03-21",
-  "opens": "",
+  "opens": "Open now",
   "opensMD": "",
   "meta": "A congressional office in Washington, D.C. · one semester",
   "body": "A funded semester working in a congressional office, for Muslim students.",
@@ -10203,20 +10174,20 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "~Early March",
-  "whenS": "est. · applications open January 2027",
-  "due": "",
-  "status": "estimate",
-  "dueMD": "03-06",
-  "opens": "January 2027",
+  "whenB": "Feb 18",
+  "whenS": "2027 · recommendation letters by Feb 26",
+  "due": "2027-02-18",
+  "status": "confirmed",
+  "dueMD": "02-18",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "Duke Law, Durham, N.C. · 4 weeks in residence in early summer (2026: May 31–June 26)",
+  "meta": "Duke Law, Durham, N.C. · 4 weeks in residence, June 1–30, 2027",
   "body": "A free four-week summer program at Duke Law: mini-courses taught by Duke Law faculty, LSAT information, visits to other law schools and law firms, and courthouse tours. Each cohort has 24 Fellows.",
   "warn": "",
   "facts": [
    [
     "Who",
-    "Students finishing their freshman or sophomore year at a four-year, technical or community college, especially first-generation and low-income students. Colleges in the Southeast are encouraged, but students from other regions can apply"
+    "US citizens and permanent residents finishing their freshman or sophomore year at a four-year, technical or community college, especially first-generation and low-income students. Colleges in the Southeast are encouraged, but students from other regions can apply"
    ],
    [
     "Pay",
@@ -11008,14 +10979,14 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Late Nov",
-  "whenS": "2027 dates and application post late Nov–early Dec",
-  "due": "",
-  "status": "none",
-  "dueMD": "",
-  "opens": "Late November 2026",
+  "whenB": "Feb 5",
+  "whenS": "2027 · 11 p.m. Central; offers are rolling",
+  "due": "2027-02-05",
+  "status": "confirmed",
+  "dueMD": "02-05",
+  "opens": "Open now",
   "opensMD": "11-25",
-  "meta": "A Burr & Forman office (the firm is in the Southeast) · summer",
+  "meta": "A Burr & Forman office · June 3–30, 2027",
   "body": "A paid summer internship at a large law firm for students who plan to go to law school. Interns get hands-on legal work, mentoring, panels and networking.",
   "warn": "",
   "facts": [
@@ -11026,6 +10997,14 @@ window.PROGRAMS = [
    [
     "Pay",
     "Paid internship; the amount isn't posted"
+   ],
+   [
+    "Where",
+    "2027 offices: Atlanta, Birmingham, Charlotte, Chicago, Columbia, Greenville, Jackson, Mobile, Tampa and Washington, D.C."
+   ],
+   [
+    "Apply",
+    "Application questions, transcript, résumé, cover letter and one recommendation"
    ]
   ]
  },
@@ -14172,7 +14151,7 @@ window.PROGRAMS = [
   "paid": null,
   "allOpen": false,
   "whenB": "Monthly",
-  "whenS": "in each borough; next Oct 27 (the 55-a program)",
+  "whenS": "in each borough; next Dec 29, 10 a.m.–1 p.m., 2 Lafayette St.",
   "due": "",
   "status": "none",
   "dueMD": "",
@@ -14185,10 +14164,6 @@ window.PROGRAMS = [
    [
     "How to sign up",
     "Sign up with <a href=\"https://a801-worksource1.nyc.gov/\">Workforce1</a>, then register for one time slot; bring photo ID and several copies of your résumé"
-   ],
-   [
-    "55-a",
-    "The Oct 27 session covers 55-a, a city hiring program for people with disabilities"
    ]
   ]
  },
@@ -16558,8 +16533,8 @@ window.PROGRAMS = [
  },
  {
   "id": "gp-port-authority-summer-internship",
-  "name": "<a href=\"https://jobs.jobvite.com/panynj/job/ozTEAfwq\">Port Authority of New York and New Jersey Summer Internship Program</a>",
-  "url": "https://jobs.jobvite.com/panynj/job/ozTEAfwq",
+  "name": "<a href=\"https://jobs.jobvite.com/panynj/search?c=College+Programs\">Port Authority of New York and New Jersey Summer Internship Program</a>",
+  "url": "https://jobs.jobvite.com/panynj/search?c=College+Programs",
   "types": [
    "summer-internship"
   ],
@@ -16574,15 +16549,15 @@ window.PROGRAMS = [
   ],
   "paid": true,
   "allOpen": false,
-  "whenB": "Opens Nov–Dec",
-  "whenS": "2027 · summer · applications open Nov–Dec 2026",
+  "whenB": "Open now",
+  "whenS": "2027 · summer; no closing date posted",
   "due": "",
   "status": "none",
   "dueMD": "",
-  "opens": "Nov–Dec 2026",
+  "opens": "Open now",
   "opensMD": "",
-  "meta": "New York City and New Jersey · about 12 weeks from late May or early June 2027",
-  "body": "Paid summer internships at the agency that runs the region's airports, bridges, tunnels, PATH and ports. Departments include Planning & Innovation and Intergovernmental Affairs, with policy among the focus areas.",
+  "meta": "New York City and New Jersey · about 12 weeks, June 3 to Aug 27, 2027",
+  "body": "Paid, full-time summer internships at the agency that runs the region's airports, bridges, tunnels, PATH and ports. About 90 roles are posted, including Government &amp; Industry Affairs (it names political science), Regional Planning, Management &amp; Budget and Media Relations.",
   "warn": "",
   "facts": [
    [
@@ -16591,11 +16566,11 @@ window.PROGRAMS = [
    ],
    [
     "Pay",
-    "Paid; the rate isn't posted on the interest form"
+    "$18.07 to $30.31 an hour, depending on the role and your school year"
    ],
    [
     "How to apply",
-    "Fill out the interest form now to hear when applications open, then apply to specific roles"
+    "Pick a role on the careers page and send a résumé; each role has its own posting"
    ]
   ],
   "short": "Port Authority summer internships"
@@ -17449,6 +17424,138 @@ window.PROGRAMS = [
    [
     "Apply",
     "CEI suggests applying through the <a href=\"https://standtogetherfellowships.org/koch-internship-program/\">Koch Internship Program</a>; you can also email a résumé as a PDF"
+   ]
+  ]
+ },
+ {
+  "id": "gp-pbk-key-into-public-service",
+  "name": "<a href=\"https://www.pbk.org/programs/keyintopublicservice\">Phi Beta Kappa Key into Public Service Scholarship</a>",
+  "url": "https://www.pbk.org/programs/keyintopublicservice",
+  "short": "Key into Public Service",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "so",
+   "jr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Jan 19",
+  "whenS": "2027 · 11:59 p.m. ET",
+  "due": "2027-01-19",
+  "status": "confirmed",
+  "dueMD": "01-19",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C., conference June 23–27, 2027 (required)",
+  "body": "A scholarship for students headed for careers in local, state or federal government. The 20 scholars also go to a conference on public service careers, with mentoring.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$7,600; travel, lodging and meals for the conference are covered"
+   ],
+   [
+    "Who",
+    "Undergraduates at colleges with a Phi Beta Kappa chapter, which includes Queens College. You must expect to graduate between Dec 1, 2027, and Aug 1, 2029; first-year students can't apply. You don't need to be a member or a US citizen"
+   ]
+  ]
+ },
+ {
+  "id": "gp-nilc-firstgen-internship",
+  "name": "<a href=\"https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746251\">National Immigration Law Center FirstGen Internship</a>",
+  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746251",
+  "short": "NILC FirstGen Internship",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Open now",
+  "whenS": "2027 · summer; no deadline posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Remote; you must live in New York or another listed state · 10 weeks, 35 hours a week",
+  "body": "A paid summer at a national immigrant rights organization for first-generation college students. Interns work on policy and campaigns (2 spots), communications (1) or human resources (1).",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Current undergraduates whose parents or guardians didn't complete a four-year bachelor's degree in the United States; you need valid work authorization"
+   ],
+   [
+    "Pay",
+    "$19 an hour"
+   ],
+   [
+    "Apply",
+    "Includes a personal essay of about 500 to 900 words on why you want the internship"
+   ]
+  ]
+ },
+ {
+  "id": "gp-institute-for-global-affairs-internship",
+  "name": "<a href=\"https://instituteforglobalaffairs.org/internship-program/\">Institute for Global Affairs Internship</a>",
+  "url": "https://instituteforglobalaffairs.org/internship-program/",
+  "short": "IGA internship",
+  "types": [
+   "fall-internship",
+   "spring-internship",
+   "summer-internship",
+   "international"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma",
+   "mpp",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "spring and summer 2027 dates not posted · fall 2026 closed Aug 28",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "New York City · 12 weeks, 10–15 hours a week",
+  "body": "Part-time work at a New York foreign policy institute: public opinion research and policy briefs, social media, a podcast, or education and outreach.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Undergraduates, graduate students and recent graduates who can work from New York City for the full term"
+   ],
+   [
+    "Pay",
+    "$17 an hour"
    ]
   ]
  }
