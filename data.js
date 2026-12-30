@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-12-28";
+window.UPDATED = "2026-12-30";
 
 window.PROGRAMS = [
  {
@@ -17556,6 +17556,1749 @@ window.PROGRAMS = [
    [
     "Pay",
     "$17 an hour"
+   ]
+  ]
+ },
+ {
+  "id": "gp-more-in-common-us-internship",
+  "name": "<a href=\"https://moreincommonus.com/careers-fellowships/\">More in Common US summer internships</a>",
+  "url": "https://moreincommonus.com/careers-fellowships/",
+  "short": "More in Common internships",
+  "types": [
+   "summer-internship",
+   "politics"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma",
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 16",
+  "whenS": "2027 · 11:59 ET",
+  "due": "2027-02-16",
+  "status": "confirmed",
+  "dueMD": "02-16",
+  "opens": "Week of Jan 4",
+  "opensMD": "01-04",
+  "meta": "Washington, D.C., New York City or remote in the US · about 8 weeks, full time",
+  "body": "Summer work at a nonpartisan research group that studies political division. Interns join the research, immigration or development team.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Current undergraduates, master's students and recent college graduates"
+   ],
+   [
+    "Pay",
+    "$26 an hour if More in Common pays you directly rather than through your university"
+   ],
+   [
+    "Apply",
+    "A résumé and short written answers"
+   ]
+  ]
+ },
+ {
+  "id": "gp-met-summer-internship",
+  "name": "<a href=\"https://www.metmuseum.org/opportunities/internships/summer-internships-for-undergraduate-and-graduate-students\">The Met summer internships (Rubio Butterfield)</a>",
+  "url": "https://www.metmuseum.org/opportunities/internships/summer-internships-for-undergraduate-and-graduate-students",
+  "short": "The Met internships",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Jan 13",
+  "whenS": "2027 · 5 p.m. ET",
+  "due": "2027-01-13",
+  "status": "confirmed",
+  "dueMD": "01-13",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "New York City · June 4–August 13, 2027 · full or part time",
+  "body": "Paid summer placements in departments across the Metropolitan Museum of Art, with a weekly seminar on museum work.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Sophomores, juniors, seniors, graduate students, and people who finished a bachelor's or master's degree within 12 months of the deadline. International applicants can apply but need US work authorization"
+   ],
+   [
+    "Pay",
+    "$26 an hour; full-time interns also get $1,500 toward housing or travel"
+   ],
+   [
+    "Apply",
+    "Short essays, unofficial transcript, résumé and two recommendation letters"
+   ]
+  ]
+ },
+ {
+  "id": "gp-whitney-museum-internship",
+  "name": "<a href=\"https://whitney.org/about/careers/internships\">Whitney Museum internships</a>",
+  "url": "https://whitney.org/about/careers/internships",
+  "short": "Whitney internships",
+  "types": [
+   "summer-internship",
+   "spring-internship"
+  ],
+  "years": [
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Feb 1",
+  "whenS": "2027 · summer",
+  "due": "2027-02-01",
+  "status": "confirmed",
+  "dueMD": "02-01",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "New York City · summer June 1–July 30, 2027, full time, in person",
+  "body": "Paid internships in museum departments at the Whitney. The summer program includes training and a weekly speaker series.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Summer: rising and graduating seniors with three years of coursework done; graduates up to six months before the start. International students need US work authorization"
+   ],
+   [
+    "Pay",
+    "$6,500 for the nine-week summer; $3,000 for a semester internship"
+   ],
+   [
+    "Apply",
+    "Résumé, essay and one recommendation letter"
+   ]
+  ]
+ },
+ {
+  "id": "gp-brooklyn-museum-internship",
+  "name": "<a href=\"https://www.brooklynmuseum.org/careers/internships-fellowships/adult-internships\">Brooklyn Museum paid internships</a>",
+  "url": "https://www.brooklynmuseum.org/careers/internships-fellowships/adult-internships",
+  "short": "Brooklyn Museum internships",
+  "types": [
+   "summer-internship",
+   "spring-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "summer 2027 deadline not posted · spring closed Nov 8",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "New York City · summer is 28 hours a week; spring and fall are part time",
+  "body": "Paid internships inside a museum department, with weekly seminars.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Undergraduates, graduate students, recent graduates and adults 21 or older who aren't in college; PhD candidates can't apply"
+   ],
+   [
+    "Pay",
+    "$17 an hour"
+   ],
+   [
+    "Apply",
+    "Résumé and cover letter"
+   ]
+  ]
+ },
+ {
+  "id": "gp-lawyers-committee-undergraduate-internship",
+  "name": "<a href=\"https://lawyerscommitteeforcivilrightsunderlaw.applytojob.com/apply/1fIYlvE9bA/2027-Summer-Undergraduate-Intern\">Lawyers' Committee for Civil Rights Under Law summer internship</a>",
+  "url": "https://lawyerscommitteeforcivilrightsunderlaw.applytojob.com/apply/1fIYlvE9bA/2027-Summer-Undergraduate-Intern",
+  "short": "Lawyers' Committee internship",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 5",
+  "whenS": "2027 · 11:59 p.m. ET",
+  "due": "2027-02-05",
+  "status": "confirmed",
+  "dueMD": "02-05",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C. or remote · May 24–August 6, 2027 · full time",
+  "body": "Policy and legal research, outreach and fact investigation at a national racial justice legal group.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students working toward a bachelor's degree"
+   ],
+   [
+    "Pay",
+    "$6,500 stipend"
+   ],
+   [
+    "Apply",
+    "Résumé and cover letter through the organization's application system"
+   ]
+  ]
+ },
+ {
+  "id": "gp-cdt-summer-internship",
+  "name": "<a href=\"https://cdt.org/careers/\">Center for Democracy &amp; Technology summer internships</a>",
+  "url": "https://cdt.org/careers/",
+  "short": "CDT internships",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Jan 18",
+  "whenS": "2027",
+  "due": "2027-01-18",
+  "status": "confirmed",
+  "dueMD": "01-18",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C. (in person encouraged; remote possible) · 10 weeks",
+  "body": "Communications, development or state policy work at a group focused on technology and civil liberties.",
+  "warn": "The legal, policy, research and technology internships are for graduate students only.",
+  "facts": [
+   [
+    "Who",
+    "Undergraduate and graduate students. International applicants need US work authorization"
+   ],
+   [
+    "Pay",
+    "$7,500 for 10 weeks, if you have no other funding for the internship"
+   ],
+   [
+    "Apply",
+    "Résumé and cover letter with a short writing prompt"
+   ]
+  ]
+ },
+ {
+  "id": "gp-robin-hood-summer-internship",
+  "name": "<a href=\"https://robinhood.org/about/careers/\">Robin Hood summer internship</a>",
+  "url": "https://robinhood.org/about/careers/",
+  "short": "Robin Hood internship",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Open now",
+  "whenS": "2027 · no deadline posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "New York City · June 7–August 13, 2027 · full time, four days a week in the office",
+  "body": "Projects in policy, programs, communications or operations at a New York anti-poverty charity.",
+  "warn": "You must be able to get at least part of the funding or a stipend through your college. Ask the college about this before you apply.",
+  "facts": [
+   [
+    "Who",
+    "Students working toward a B.A. or B.S."
+   ],
+   [
+    "Pay",
+    "$7,000 in total, combining funding from your college with money from Robin Hood"
+   ]
+  ]
+ },
+ {
+  "id": "gp-americans-for-the-arts-internship",
+  "name": "<a href=\"https://americanforthearts.applytojob.com/apply\">Americans for the Arts internships</a>",
+  "url": "https://americanforthearts.applytojob.com/apply",
+  "short": "Americans for the Arts internships",
+  "types": [
+   "summer-internship",
+   "spring-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 3",
+  "whenS": "2027 · 3 p.m. ET",
+  "due": "2027-01-03",
+  "status": "confirmed",
+  "dueMD": "01-03",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C. or remote, depending on the role · 12 weeks, full time",
+  "body": "Internships at a national arts advocacy group, including research and marketing roles.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Varies by role. The marketing role is for current college students; the summer research role suits graduate students and people who have finished college"
+   ],
+   [
+    "Pay",
+    "$18.40 an hour"
+   ],
+   [
+    "Apply",
+    "Résumé and cover letter"
+   ]
+  ]
+ },
+ {
+  "id": "gp-nyc-college-aide",
+  "name": "<a href=\"https://cityjobs.nyc.gov/jobs?q=college%20aide\">NYC College Aide jobs</a>",
+  "url": "https://cityjobs.nyc.gov/jobs?q=college%20aide",
+  "short": "NYC College Aide",
+  "types": [
+   "fall-internship",
+   "spring-internship",
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "mpa",
+   "mpp"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Rolling",
+  "whenS": "openings posted year round",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Rolling",
+  "opensMD": "",
+  "meta": "New York City agencies · part time during classes; full time allowed during breaks",
+  "body": "Paid hourly jobs for enrolled students at city agencies, in work such as policy research, human resources and finance.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students enrolled at an accredited college or graduate school. City residency is generally required within 90 days of appointment"
+   ],
+   [
+    "Pay",
+    "Varies by posting, often starting at $17.50 an hour"
+   ],
+   [
+    "Apply",
+    "Apply to each posting on the city jobs site"
+   ]
+  ]
+ },
+ {
+  "id": "gp-mpi-young-scholars",
+  "name": "<a href=\"https://www.migrationpolicy.org/about/work-with-us/internships\">Migration Policy Institute internships</a>",
+  "url": "https://www.migrationpolicy.org/about/work-with-us/internships",
+  "short": "MPI internships",
+  "types": [
+   "summer-internship",
+   "fall-internship",
+   "spring-internship",
+   "international"
+  ],
+  "years": [
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma",
+   "mpp"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "~Feb 15",
+  "whenS": "2027 · summer; fall Jun 15, spring Oct 15",
+  "due": "2027-02-15",
+  "status": "estimate",
+  "dueMD": "02-15",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, D.C. or remote · 4 months, full or part time",
+  "body": "Research or communications work on immigration policy in the United States and abroad.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "At least a junior in college; graduates and early-career people can apply. US citizenship isn't required, but work authorization is needed if you work in the US"
+   ],
+   [
+    "Pay",
+    "$1,472 every two weeks for full time; prorated for part time"
+   ]
+  ]
+ },
+ {
+  "id": "gp-cbo-summer-internship",
+  "name": "<a href=\"https://cbo.clayhr.com/jobboard/#/position/view/342562/Summer_Internship_Program\">Congressional Budget Office summer internship</a>",
+  "url": "https://cbo.clayhr.com/jobboard/#/position/view/342562/Summer_Internship_Program",
+  "short": "CBO internship",
+  "types": [
+   "summer-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 15",
+  "whenS": "2027",
+  "due": "2027-02-15",
+  "status": "confirmed",
+  "dueMD": "02-15",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Washington, D.C. · hybrid · June 1–August 6, 2027",
+  "body": "Budget, economic and policy analysis at the nonpartisan agency that serves Congress.",
+  "warn": "Political science isn't named in the list of majors. Show your statistics, economics or policy coursework.",
+  "facts": [
+   [
+    "Who",
+    "Students pursuing an undergraduate or graduate degree in economics, public policy, statistics, data science or a related field"
+   ],
+   [
+    "Pay",
+    "$20 to $35 an hour, based on education and experience"
+   ],
+   [
+    "Apply",
+    "Cover letter and résumé through cbo.gov/careers"
+   ]
+  ]
+ },
+ {
+  "id": "gp-capal-public-service-internship",
+  "name": "<a href=\"https://www.capal.org/site/scholarship-internship-program\">CAPAL Public Service Internship and Scholarship</a>",
+  "url": "https://www.capal.org/site/scholarship-internship-program",
+  "short": "CAPAL internship",
+  "types": [
+   "summer-internship",
+   "fall-internship",
+   "spring-internship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Mar 6",
+  "whenS": "last cycle · summer",
+  "due": "",
+  "status": "last",
+  "dueMD": "03-06",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, D.C. area and across the US",
+  "body": "Public sector internships with mentoring and training, run by a group focused on Asian American, Native Hawaiian and Pacific Islander leadership. All students can apply.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students, people on a gap year and recent graduates, in any major. Internships are open to citizens, permanent residents and some visa holders; the scholarships are open to everyone"
+   ],
+   [
+    "Pay",
+    "At least a $3,000 stipend"
+   ],
+   [
+    "Apply",
+    "Application form, personal statement, résumé, transcript and one recommendation"
+   ]
+  ]
+ },
+ {
+  "id": "gp-google-public-policy-fellowship",
+  "name": "<a href=\"https://www.google.com/policyfellowship/usa/faq/\">Google Public Policy Fellowship (US)</a>",
+  "url": "https://www.google.com/policyfellowship/usa/faq/",
+  "short": "Google Policy Fellowship",
+  "types": [
+   "summer-internship",
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "jd",
+   "mpp",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Apr 9",
+  "whenS": "last cycle · noon ET",
+  "due": "",
+  "status": "last",
+  "dueMD": "04-09",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, D.C. · summer, June to August · full or part time",
+  "body": "A paid summer working on internet and technology policy at a public interest organization.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Students in any major, 18 or older, enrolled or accepted at a college or graduate program. You must be authorized to work in the US"
+   ],
+   [
+    "Pay",
+    "$12,000 full time or $6,000 part time"
+   ],
+   [
+    "Apply",
+    "You can apply to up to two host organizations"
+   ]
+  ]
+ },
+ {
+  "id": "gp-harris-social-impact-fellowship",
+  "name": "<a href=\"https://info.harris.uchicago.edu/social-impact-fellowship\">Harris Social Impact Fellowship (UChicago)</a>",
+  "url": "https://info.harris.uchicago.edu/social-impact-fellowship",
+  "short": "Harris Social Impact Fellowship",
+  "types": [
+   "after",
+   "fellowship"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "phd",
+   "predoc"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Nov 29",
+  "whenS": "last cycle · round 2",
+  "due": "",
+  "status": "last",
+  "dueMD": "11-29",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Chicago · 11 months, July to June, in person",
+  "body": "Eight weeks of courses in research methods and data analysis, then nine months at a research center or policy institute.",
+  "warn": "The program looks for strong quantitative skills.",
+  "facts": [
+   [
+    "Who",
+    "Recent graduates and early-career people with technical, quantitative or analytical experience who can work in the US"
+   ],
+   [
+    "Pay",
+    "$75,000 stipend for living and health costs"
+   ]
+  ]
+ },
+ {
+  "id": "gp-stanford-law-empirical-research-fellowship",
+  "name": "<a href=\"https://law.stanford.edu/research/sls-fellowships/empirical-research-fellowship/\">Stanford Law Empirical Research Fellowship</a>",
+  "url": "https://law.stanford.edu/research/sls-fellowships/empirical-research-fellowship/",
+  "short": "Stanford Law empirical fellowship",
+  "types": [
+   "after",
+   "fellowship"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "predoc",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "2027 applications closed",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Stanford, California · full time, one year, renewable for a second",
+  "body": "Full-time research with Stanford Law faculty on data-based social science questions about policy.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Graduating seniors and recent college or master's graduates with training in causal inference or machine learning"
+   ],
+   [
+    "Pay",
+    "$31.40 to $35 an hour"
+   ]
+  ]
+ },
+ {
+  "id": "gp-nyu-furman-center-policy-fellow",
+  "name": "<a href=\"https://www.furmancenter.org/job/policy-fellow/\">NYU Furman Center Policy Fellow</a>",
+  "url": "https://www.furmancenter.org/job/policy-fellow/",
+  "short": "Furman Center Policy Fellow",
+  "types": [
+   "after"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "predoc",
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Open now",
+  "whenS": "2027 · no deadline posted; review has begun",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "New York City · full time, about two years, starting summer or fall 2027",
+  "body": "Housing and land use research, split between academic projects and policy work.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "People with strong quantitative and writing skills and some experience with empirical methods"
+   ],
+   [
+    "Pay",
+    "$60,000 to $70,000 a year"
+   ],
+   [
+    "Also",
+    "The center's <a href=\"https://www.furmancenter.org/job/policy-fellow-housing-solutions-lab/\">Housing Solutions Lab fellow</a> is open to recent college graduates"
+   ],
+   [
+    "Apply",
+    "Email a résumé, cover letter, publication sample and three references"
+   ]
+  ]
+ },
+ {
+  "id": "gp-mats-program",
+  "name": "<a href=\"https://www.matsprogram.org/apply\">MATS research program</a>",
+  "url": "https://www.matsprogram.org/apply",
+  "short": "MATS",
+  "types": [
+   "summer-research",
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma",
+   "mpp"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Jan 10",
+  "whenS": "2027 · end of day, anywhere on Earth",
+  "due": "2027-01-10",
+  "status": "confirmed",
+  "dueMD": "01-10",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Berkeley and London · June 1–August 20, 2027 · full time",
+  "body": "Mentored research on reducing serious risks from AI, with tracks that include policy and governance.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Applicants range from undergraduates to professionals; admission is very competitive. International fellows can get J-1 visa sponsorship"
+   ],
+   [
+    "Pay",
+    "$6,400 a month, with housing and travel covered"
+   ],
+   [
+    "Apply",
+    "Short responses; the policy track also asks for writing samples"
+   ]
+  ]
+ },
+ {
+  "id": "gp-fig-fellowship",
+  "name": "<a href=\"https://futureimpact.squarespace.com/fellowship\">Future Impact Group fellowship</a>",
+  "url": "https://futureimpact.squarespace.com/fellowship",
+  "short": "FIG fellowship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 26",
+  "whenS": "2027 · 23:59 anywhere on Earth",
+  "due": "2027-01-26",
+  "status": "confirmed",
+  "dueMD": "01-26",
+  "opens": "Jan 4",
+  "opensMD": "01-04",
+  "meta": "Remote · March 15–June 11, 2027 · 8 to 10 hours a week",
+  "body": "Part-time research with a project lead on AI questions, including governance and concentration of power.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Each project lead looks for something different; you can apply while studying or working"
+   ],
+   [
+    "Pay",
+    "$2,000 stipend"
+   ],
+   [
+    "Apply",
+    "A short form and CV, then one written task per project"
+   ]
+  ]
+ },
+ {
+  "id": "gp-bbq-plus-academic-fellowship",
+  "name": "<a href=\"https://www.bbqplus.org/fellowship/apply\">BBQ+ Academic Fellowship</a>",
+  "url": "https://www.bbqplus.org/fellowship/apply",
+  "short": "BBQ+ fellowship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "May 1",
+  "whenS": "last cycle",
+  "due": "",
+  "status": "last",
+  "dueMD": "05-01",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Remote · about mid-September to April · weekly Friday meetings",
+  "body": "A year of mentored research for scholars in race, Indigenous, postcolonial and queer studies.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Underrepresented scholars, including sophomores, juniors, seniors and recent graduates. Undocumented and international applicants can apply"
+   ],
+   [
+    "Pay",
+    "$1,000 research stipend for college students"
+   ],
+   [
+    "Apply",
+    "Cover letter, research proposal, CV and a writing sample"
+   ]
+  ]
+ },
+ {
+  "id": "gp-aaas-mass-media-fellowship",
+  "name": "<a href=\"https://www.aaas.org/programs/mass-media-fellowship\">AAAS Mass Media Science &amp; Engineering Fellowship</a>",
+  "url": "https://www.aaas.org/programs/mass-media-fellowship",
+  "short": "AAAS Mass Media Fellowship",
+  "types": [
+   "summer-internship",
+   "journalism"
+  ],
+  "years": [
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Jan 4",
+  "whenS": "2027",
+  "due": "2027-01-04",
+  "status": "confirmed",
+  "dueMD": "01-04",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "News organizations around the US · June 9–August 24, 2027",
+  "body": "A summer reporting on science at a newsroom. Social science students can apply.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Upper-level undergraduates, graduate students and people within a year of finishing, in the sciences or social sciences. You need US citizenship or a visa that lets you be paid for summer work"
+   ],
+   [
+    "Pay",
+    "$10,000 stipend plus travel; no housing"
+   ],
+   [
+    "Apply",
+    "Short answers, two writing samples and a CV"
+   ]
+  ]
+ },
+ {
+  "id": "gp-roothbert-fund-scholarship",
+  "name": "<a href=\"https://www.roothbertfund.org/scholarships\">Roothbert Fund Scholarship</a>",
+  "url": "https://www.roothbertfund.org/scholarships",
+  "short": "Roothbert Fund",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "~Feb 1",
+  "whenS": "2027 · due Feb 1 every year",
+  "due": "2027-02-01",
+  "status": "estimate",
+  "dueMD": "02-01",
+  "opens": "Open now",
+  "opensMD": "11-01",
+  "meta": "Study at a US college or graduate school · interview usually in person",
+  "body": "A New York-based scholarship for students with financial need whose daily actions are guided by spiritual values. It can be renewed.",
+  "warn": "An interview in New York, Washington, Philadelphia or New Haven is required, and travel is not reimbursed.",
+  "facts": [
+   [
+    "Award",
+    "Typically $5,000 to $7,000"
+   ],
+   [
+    "Who",
+    "Undergraduates with at least one year of college and graduate students are preferred, as are New York and other Eastern state residents"
+   ],
+   [
+    "Apply",
+    "Form, transcript, three autobiographical essays and three recommendation letters"
+   ]
+  ]
+ },
+ {
+  "id": "gp-32bj-training-fund-scholarship",
+  "name": "<a href=\"https://trainingcdn.32bjfunds.org/catalog/Westchester.pdf\">32BJ Training Fund Scholarship</a>",
+  "url": "https://trainingcdn.32bjfunds.org/catalog/Westchester.pdf",
+  "short": "32BJ scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "~Jan 31",
+  "whenS": "2027 · from the 2026–27 catalog",
+  "due": "2027-01-31",
+  "status": "estimate",
+  "dueMD": "01-31",
+  "opens": "Nov 1",
+  "opensMD": "11-01",
+  "meta": "For 32BJ union families · apply in the member portal",
+  "body": "Scholarships from the 32BJ union's training fund for members and their eligible dependents, for bachelor's or graduate study.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "A limited number of awards: up to $20,000 toward a bachelor's degree or $32,000 toward a graduate degree"
+   ],
+   [
+    "Who",
+    "32BJ members and their eligible dependents"
+   ],
+   [
+    "Apply",
+    "Check eligibility and apply at <a href=\"https://32bjmemberportal.org\">32bjmemberportal.org</a> or call 888-284-3225"
+   ]
+  ]
+ },
+ {
+  "id": "gp-union-plus-scholarship",
+  "name": "<a href=\"https://www.unionplus.org/benefits/education/union-plus-scholarships\">Union Plus Scholarship</a>",
+  "url": "https://www.unionplus.org/benefits/education/union-plus-scholarships",
+  "short": "Union Plus",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 31",
+  "whenS": "2027",
+  "due": "2027-01-31",
+  "status": "confirmed",
+  "dueMD": "01-31",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "For union families · one-time award for study starting fall 2027",
+  "body": "A scholarship for members of participating unions, their spouses and their dependent children. It covers any year of college or graduate school.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$1,000 to $4,000; you can apply again each year"
+   ],
+   [
+    "Who",
+    "The member (you, your spouse or your parent) needs one year of continuous union membership by May 31, 2027. A 3.0 GPA or higher is recommended"
+   ],
+   [
+    "AFSCME members",
+    "The same application also enters you for the $5,000 <a href=\"https://afscme.org/member-resources/scholarships/gerald-w-mcentee-scholarship/\">Gerald W. McEntee Scholarship</a>; answer yes to the AFSCME question and write one more essay"
+   ]
+  ]
+ },
+ {
+  "id": "gp-psa-penniman-scholarship",
+  "name": "<a href=\"https://pisigmaalpha.org/graduate-scholarship/\">Pi Sigma Alpha Howard Penniman Graduate Scholarship</a>",
+  "url": "https://pisigmaalpha.org/graduate-scholarship/",
+  "short": "Penniman Scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "sr"
+  ],
+  "degrees": [
+   "phd",
+   "ma",
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "~May 1",
+  "whenS": "2027 · your chapter nominates you",
+  "due": "2027-05-01",
+  "status": "estimate",
+  "dueMD": "05-01",
+  "opens": "Early 2027",
+  "opensMD": "",
+  "meta": "For students starting graduate study in political science",
+  "body": "An award for Pi Sigma Alpha members who will begin graduate study in political science in the coming school year. Your chapter advisor nominates you.",
+  "warn": "You need to be a member. Ask the department whether the Queens College chapter is active.",
+  "facts": [
+   [
+    "Award",
+    "$2,000; up to 5 a year"
+   ],
+   [
+    "Who",
+    "Pi Sigma Alpha members entering graduate school in political science. Law students don't qualify"
+   ],
+   [
+    "Apply",
+    "Each chapter nominates one person: two statements, an advisor letter, two faculty letters and a transcript"
+   ]
+  ]
+ },
+ {
+  "id": "gp-iman-graduate-scholarship",
+  "name": "<a href=\"https://iman-wa.org/scholarships\">IMAN Graduate School Scholarship</a>",
+  "url": "https://iman-wa.org/scholarships",
+  "short": "IMAN scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "~Feb 1",
+  "whenS": "2027 · due Feb 1 every year",
+  "due": "2027-02-01",
+  "status": "estimate",
+  "dueMD": "02-01",
+  "opens": "Sept 1",
+  "opensMD": "09-01",
+  "meta": "One-time award for graduate study at a US school",
+  "body": "A scholarship from a Washington State Islamic center for graduate students with leadership promise who want to serve people of all faiths.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "Up to $20,000, one recipient"
+   ],
+   [
+    "Who",
+    "US citizens, permanent residents, or people with a valid student visa for graduate study"
+   ],
+   [
+    "Apply",
+    "Form, transcript, three reference letters and a two-page essay"
+   ]
+  ]
+ },
+ {
+  "id": "gp-dar-griswold-scholarship",
+  "name": "<a href=\"https://dar.academicworks.com/opportunities/1247\">DAR Enid Hall Griswold Memorial Scholarship</a>",
+  "url": "https://dar.academicworks.com/opportunities/1247",
+  "short": "DAR Griswold Scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "jr",
+   "sr"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 31",
+  "whenS": "2027",
+  "due": "2027-01-31",
+  "status": "confirmed",
+  "dueMD": "01-31",
+  "opens": "",
+  "opensMD": "",
+  "meta": "One-time award from the Daughters of the American Revolution",
+  "body": "A scholarship for juniors and seniors at US colleges who major in political science, history, government or economics.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$5,000; two awards"
+   ],
+   [
+    "Who",
+    "US citizens who are college juniors or seniors in one of those four majors"
+   ],
+   [
+    "Apply",
+    "Sign in and complete the General Application on the DAR scholarship site"
+   ]
+  ]
+ },
+ {
+  "id": "gp-taco-bell-live-mas",
+  "name": "<a href=\"https://tacobellfoundation.org/live-mas-scholarship/eligibilityfaq/\">Taco Bell Foundation Live Más Scholarship</a>",
+  "url": "https://tacobellfoundation.org/live-mas-scholarship/eligibilityfaq/",
+  "short": "Live Más Scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 5",
+  "whenS": "2027 · 5 p.m. PT",
+  "due": "2027-01-05",
+  "status": "confirmed",
+  "dueMD": "01-05",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Video or essay · funds start fall 2027",
+  "body": "A scholarship built around a short story about your passion instead of grades. It also offers mentoring and career resources.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "Ages 16 to 26 for new applicants, enrolled or planning to enroll in college or training, and legal US residents. Financial need is one factor"
+   ],
+   [
+    "Apply",
+    "A video of 30 seconds to 2 minutes or an essay of 250 to 500 words. No GPA, transcript or recommendation letters"
+   ]
+  ]
+ },
+ {
+  "id": "gp-rachel-tanur-prize",
+  "name": "<a href=\"https://racheltanurmemorialprize.ssrc.org/\">Rachel Tanur Memorial Prize for Visual Sociology</a>",
+  "url": "https://racheltanurmemorialprize.ssrc.org/",
+  "short": "Rachel Tanur Prize",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Feb 9",
+  "whenS": "2027 · 11:59 p.m. EST",
+  "due": "2027-02-09",
+  "status": "confirmed",
+  "dueMD": "02-09",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Online entry · awarded every two years",
+  "body": "A prize for social science students who use photography to study social life. You write about one of Tanur's photos and one of your own.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$5,000, $2,500 and $1,500; travel to the 2027 sociology congress in South Korea is paid for the first-place winner"
+   ],
+   [
+    "Who",
+    "Undergraduate and graduate students in any social science, worldwide, enrolled when they apply"
+   ],
+   [
+    "Apply",
+    "Two commentaries of up to 500 words each. No AI-generated photos"
+   ]
+  ]
+ },
+ {
+  "id": "gp-nyaapor-young-scholars",
+  "name": "<a href=\"https://www.nyaapor.org/submit-your-research\">NYAAPOR Young Public Opinion Scholars competition</a>",
+  "url": "https://www.nyaapor.org/submit-your-research",
+  "short": "NYAAPOR student competition",
+  "types": [
+   "conference"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "predoc",
+   "ma",
+   "mpp",
+   "mpa"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "~Late Mar",
+  "whenS": "2027 · submissions not open yet",
+  "due": "2027-03-31",
+  "status": "estimate",
+  "dueMD": "03-31",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Online presentation in late April · 250-word abstract",
+  "body": "A research competition in public opinion and survey methods run by the New York and Pennsylvania-New Jersey polling associations. Finalists present to a panel of judges.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "$1,000 for first place and $500 for second"
+   ],
+   [
+    "Who",
+    "Undergraduate and graduate students and people who finished a degree in the last year, based in New York, New Jersey, Connecticut or Pennsylvania"
+   ],
+   [
+    "Apply",
+    "Send a 250-word abstract; no full paper is needed"
+   ]
+  ]
+ },
+ {
+  "id": "gp-adc-abourezk-scholarship",
+  "name": "<a href=\"https://adc.org/senator-james-abourezk-public-affairs-scholarship/\">ADC Senator James Abourezk Public Affairs Scholarship</a>",
+  "url": "https://adc.org/senator-james-abourezk-public-affairs-scholarship/",
+  "short": "Abourezk Scholarship",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "annual · no deadline posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "For Arab American students of political science and public policy",
+  "body": "An annual scholarship from the American-Arab Anti-Discrimination Committee for undergraduate and graduate students committed to public affairs.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "Amount not posted"
+   ],
+   [
+    "Who",
+    "US citizens of Arab heritage with at least a 3.0 GPA"
+   ],
+   [
+    "Apply",
+    "Personal statement, two letters from political science or public policy professors and official transcripts"
+   ]
+  ]
+ },
+ {
+  "id": "gp-uncf-nyc-scholarships",
+  "name": "<a href=\"https://uncf.org/the-latest/scholarships-for-november-at-uncf\">UNCF scholarships for New York City residents (Matisse and Edna Blum)</a>",
+  "url": "https://uncf.org/the-latest/scholarships-for-november-at-uncf",
+  "short": "UNCF NYC scholarships",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Nov 23",
+  "whenS": "last cycle · Matisse Nov 27",
+  "due": "",
+  "status": "last",
+  "dueMD": "11-23",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Two need-based awards",
+  "body": "Two need-based UNCF scholarships for students who live in New York City: the Pierre and Tana Matisse Scholarship and the Edna Blum Scholarship.",
+  "warn": "The portal may add rules such as a minimum GPA or background; check before you apply.",
+  "facts": [
+   [
+    "Award",
+    "Matisse: up to $7,500, renewable. Edna Blum: up to $5,000"
+   ],
+   [
+    "Who",
+    "Matisse: full-time undergraduate and graduate students who live in one of the five boroughs. Edna Blum: New York City residents at a four-year college, undergraduate or graduate"
+   ],
+   [
+    "Apply",
+    "Through the <a href=\"https://opportunities.uncf.org/s/pre-login-welcome-page\">UNCF application portal</a>"
+   ]
+  ],
+  "residency": "nyc"
+ },
+ {
+  "id": "gp-iasc-data-analysis-competition",
+  "name": "<a href=\"https://iasc-isi.org/2026/11/03/call-for-entries-to-the-2027-iasc-data-analysis-competition/\">IASC Data Analysis Competition</a>",
+  "url": "https://iasc-isi.org/2026/11/03/call-for-entries-to-the-2027-iasc-data-analysis-competition/",
+  "short": "IASC data competition",
+  "types": [
+   "conference"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "predoc",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": true,
+  "whenB": "Mar 12",
+  "whenS": "2027",
+  "due": "2027-03-12",
+  "status": "confirmed",
+  "dueMD": "03-12",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Poster entry · solo or teams of up to five",
+  "body": "A poster competition from an international statistical computing association. The 2027 theme is demographic change.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "Travel grants of up to 1,500, 800 and 400 euros for the top three posters, paid only if presented in person"
+   ],
+   [
+    "Who",
+    "Open to everyone"
+   ],
+   [
+    "Apply",
+    "A PDF poster that lists your data sources"
+   ]
+  ]
+ },
+ {
+  "id": "gp-nsf-grfp",
+  "name": "<a href=\"https://www.nsfgrfp.org/\">NSF Graduate Research Fellowship (GRFP)</a>",
+  "url": "https://www.nsfgrfp.org/",
+  "short": "NSF GRFP",
+  "types": [
+   "fellowship"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Oct 20",
+  "whenS": "last cycle · social sciences",
+  "due": "",
+  "status": "last",
+  "dueMD": "10-20",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Three years of support for research-based graduate study",
+  "body": "A federal fellowship for research master's and PhD study in STEM fields, including social sciences. College seniors can apply before they start graduate school.",
+  "warn": "",
+  "facts": [
+   [
+    "Award",
+    "For each of three years, a $37,000 stipend plus a $16,000 education allowance paid to the school"
+   ],
+   [
+    "Who",
+    "US citizens, nationals and permanent residents who are college seniors, bachelor's holders with no graduate study, or beginning graduate students"
+   ],
+   [
+    "Apply",
+    "Read the <a href=\"https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program\">NSF program page</a> for the current rules"
+   ]
+  ]
+ },
+ {
+  "id": "gp-icpsr-summer-scholarships",
+  "name": "<a href=\"https://www.icpsr.umich.edu/sites/icpsr/sumprog/scholarships/\">ICPSR Summer Program scholarships</a>",
+  "url": "https://www.icpsr.umich.edu/sites/icpsr/sumprog/scholarships/",
+  "short": "ICPSR scholarships",
+  "types": [
+   "course"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "predoc",
+   "ma",
+   "mpp"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "2027 · registration opens Feb 1; deadline not posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Feb 1, 2027",
+  "opensMD": "02-01",
+  "meta": "Quantitative methods courses at the University of Michigan",
+  "body": "Scholarships that pay the registration fee for a summer session in statistics and research methods. Some also cover campus housing and meals.",
+  "warn": "If you are a graduating senior, confirm that you count before you apply.",
+  "facts": [
+   [
+    "Who",
+    "The McCune and Opportunity awards are for incoming or current graduate students at US schools. The general ICPSR scholarship is open to social science students, and the Miller award to students researching electoral or political behavior"
+   ],
+   [
+    "Covers",
+    "Registration fee; Miller, McCune and Opportunity also help with in-person attendance"
+   ],
+   [
+    "Apply",
+    "A separate application for each scholarship"
+   ]
+  ]
+ },
+ {
+  "id": "gp-govai-dc-fellowship",
+  "name": "<a href=\"https://www.governance.ai/post/dc-summer-fellowship-2027\">GovAI DC Summer Fellowship</a>",
+  "url": "https://www.governance.ai/post/dc-summer-fellowship-2027",
+  "short": "GovAI DC Fellowship",
+  "types": [
+   "summer-internship",
+   "fellowship"
+  ],
+  "years": [
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "mpp",
+   "mpa",
+   "ma",
+   "jd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "2027 applications closed; next round not posted",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Washington, D.C. · June 7–August 27, 2027 · in person",
+  "body": "A three-month research fellowship on American AI policy. Fellows carry out their own project with expert guidance.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "$24,500 stipend plus help with travel to D.C."
+   ],
+   [
+    "Who",
+    "Early-career and experienced applicants; promising undergraduates are welcome. You need the right to work in the US"
+   ]
+  ]
+ },
+ {
+  "id": "gp-cbai-research-fellowship",
+  "name": "<a href=\"https://www.cbai.ai/ais-research-fellowship\">CBAI Summer Research Fellowship in AI Safety</a>",
+  "url": "https://www.cbai.ai/ais-research-fellowship",
+  "short": "CBAI fellowship",
+  "types": [
+   "summer-research"
+  ],
+  "years": [
+   "fr",
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma",
+   "mpp"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "TBA",
+  "whenS": "2027 · applications open early 2027",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "Early 2027",
+  "opensMD": "",
+  "meta": "Cambridge, Mass. · summer 2027",
+  "body": "A mentored research fellowship on the safety of AI systems, including governance research. The program says it puts a heavy emphasis on undergraduates.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "The fall 2026 round paid a $12,500 stipend for ten weeks"
+   ],
+   [
+    "Who",
+    "At least 18; undergraduate and graduate students, postdocs and recent graduates. You need the right to work in the US, or a J-1 visa in the summer round"
+   ]
+  ]
+ },
+ {
+  "id": "gp-tiip-academia-sinica",
+  "name": "<a href=\"https://tigpsip.apps.sinica.edu.tw/\">Taiwan International Internship Program (Academia Sinica)</a>",
+  "url": "https://tigpsip.apps.sinica.edu.tw/",
+  "short": "TIIP Taiwan",
+  "types": [
+   "summer-research",
+   "international"
+  ],
+  "years": [
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "phd",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Jan 15",
+  "whenS": "2027 · 11:59 p.m. Taiwan time",
+  "due": "2027-01-15",
+  "status": "confirmed",
+  "dueMD": "01-15",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Taiwan · two months of research with a host mentor",
+  "body": "A paid research internship at Taiwan's national research academy. You work in a mentor's lab or institute and finish with a poster and talk.",
+  "warn": "",
+  "facts": [
+   [
+    "Pay",
+    "Monthly stipend plus half of a round-trip economy airfare, up to NT$15,000 (<a href=\"https://tigp.sinica.edu.tw/archives/1a605f27428eb39f\">terms</a>)"
+   ],
+   [
+    "Who",
+    "Undergraduates who will get a bachelor's degree in 2027 or 2028, master's students and degree holders. No PhD students; you can't be a Taiwanese citizen (<a href=\"https://tiip.dia.sinica.edu.tw/pages/4048\">eligibility</a>)"
+   ]
+  ]
+ },
+ {
+  "id": "gp-mosaic-taiwan",
+  "name": "<a href=\"https://roc-taiwan.org/usnyc_en/post/9473.html\">Mosaic Taiwan fellowship</a>",
+  "url": "https://roc-taiwan.org/usnyc_en/post/9473.html",
+  "short": "Mosaic Taiwan",
+  "types": [
+   "visit",
+   "international"
+  ],
+  "years": [
+   "so",
+   "jr",
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma",
+   "jd",
+   "phd"
+  ],
+  "paid": null,
+  "allOpen": false,
+  "whenB": "Mar 11",
+  "whenS": "last cycle · opens about mid-Feb",
+  "due": "",
+  "status": "last",
+  "dueMD": "03-11",
+  "opens": "",
+  "opensMD": "02-12",
+  "meta": "Taiwan · 12 days in June",
+  "body": "A short exchange program from Taiwan's Foreign Ministry with workshops, lectures and site visits. New York applicants apply to the Taipei office in Manhattan.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "US citizens ages 20 to 35 who live, study or work in New York, New Jersey, Connecticut or Pennsylvania and have not been to Taiwan on a government-sponsored program"
+   ],
+   [
+    "Apply",
+    "Form, biography, CV, two recommendation letters, transcript and essay"
    ]
   ]
  }
