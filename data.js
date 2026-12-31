@@ -1,7 +1,7 @@
 // Opportunities database. One entry per program; every degree tab, the deadline board and the
 // Commons export read from it. Each field is described in the project notes.
 // the date programs and deadlines were last checked; the home page and All opportunities show it
-window.UPDATED = "2026-12-30";
+window.UPDATED = "2026-12-31";
 
 window.PROGRAMS = [
  {
@@ -19299,6 +19299,183 @@ window.PROGRAMS = [
    [
     "Apply",
     "Form, biography, CV, two recommendation letters, transcript and essay"
+   ]
+  ]
+ },
+ {
+  "id": "gp-claude-corps",
+  "name": "<a href=\"https://www.anthropic.com/claude-corps/fellow\">Claude Corps</a>",
+  "url": "https://www.anthropic.com/claude-corps/fellow",
+  "short": "Claude Corps",
+  "types": [
+   "fellowship",
+   "after"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Feb 28",
+  "whenS": "2027 · reviewed as they arrive",
+  "due": "2027-02-28",
+  "status": "confirmed",
+  "dueMD": "02-28",
+  "opens": "Open now",
+  "opensMD": "",
+  "meta": "Nonprofits across the US · 12 months from August 2027 · mostly on site",
+  "body": "A full-time paid year at a nonprofit, helping it use AI in areas such as legal services, housing and education. Training comes first, and you don't need to know how to code.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "People 18 or older at the start of their careers; no degree required. You need US work authorization that lasts all 12 months without an employer sponsor; F-1 OPT and CPT don't count. Not for people who will be full-time students that year"
+   ],
+   [
+    "Pay",
+    "$85,000 with benefits, plus help with moving costs"
+   ],
+   [
+    "Apply",
+    "A short form, two free online courses and two short answers, then a take-home task and interviews"
+   ],
+   [
+    "Location",
+    "Your placement could be anywhere in the country, so be ready to move"
+   ]
+  ]
+ },
+ {
+  "id": "gp-treasury-ia-junior-fellowship",
+  "name": "<a href=\"https://home.treasury.gov/about/careers-at-treasury/studentinternship-programs/international-affairs-junior-fellowship\">Treasury International Affairs Junior Fellowship</a>",
+  "url": "https://home.treasury.gov/about/careers-at-treasury/studentinternship-programs/international-affairs-junior-fellowship",
+  "short": "Treasury Junior Fellowship",
+  "types": [
+   "fellowship",
+   "after",
+   "international"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma",
+   "phd"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Oct 31",
+  "whenS": "last cycle · for summer 2027 start",
+  "due": "",
+  "status": "last",
+  "dueMD": "10-31",
+  "opens": "",
+  "opensMD": "",
+  "meta": "U.S. Department of the Treasury · 2 years",
+  "body": "A two-year job on international economic policy for new college graduates. Fellows draft policy proposals, study economic developments and support meetings with groups such as the IMF and World Bank.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "US citizens who recently finished or will soon finish a bachelor's, with coursework in economics, public policy, finance or international relations; you must be able to get a security clearance"
+   ],
+   [
+    "Pay",
+    "Federal salary, usually at the GS-9 level, with benefits"
+   ],
+   [
+    "Apply",
+    "Cover letter, resume of two pages at most, one recommendation letter and transcripts by email. The resume must show 52 weeks (2,080 hours) of relevant work, volunteering or activities"
+   ]
+  ]
+ },
+ {
+  "id": "gp-tarbell-fellowship",
+  "name": "<a href=\"https://www.tarbellcenter.org/fellowship\">Tarbell Fellowship (AI journalism)</a>",
+  "url": "https://www.tarbellcenter.org/fellowship",
+  "short": "Tarbell Fellowship",
+  "types": [
+   "fellowship",
+   "after",
+   "journalism"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Nov 22",
+  "whenS": "last cycle · opened Sept 28",
+  "due": "",
+  "status": "last",
+  "dueMD": "11-22",
+  "opens": "",
+  "opensMD": "",
+  "meta": "Newsrooms in New York, Washington, D.C., and other cities · 12 months from June",
+  "body": "A paid year covering artificial intelligence, with a training course followed by about nine months in a partner newsroom.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "No degree or journalism experience required, but you need strong writing. Visa sponsorship is uncommon. Can't be combined with a graduate program"
+   ],
+   [
+    "Pay",
+    "$75,000 to $120,000 for early-career fellows, depending on experience and location"
+   ]
+  ]
+ },
+ {
+  "id": "gp-civicspark-fellowship",
+  "name": "<a href=\"https://civicsparkfellowship.org/fellow/\">CivicSpark Fellowship</a>",
+  "url": "https://civicsparkfellowship.org/fellow/",
+  "short": "CivicSpark",
+  "types": [
+   "fellowship",
+   "after"
+  ],
+  "years": [
+   "sr",
+   "grad"
+  ],
+  "degrees": [
+   "mpp",
+   "mpa",
+   "ma"
+  ],
+  "paid": true,
+  "allOpen": false,
+  "whenB": "Apr–May",
+  "whenS": "2027 · opens in April",
+  "due": "",
+  "status": "none",
+  "dueMD": "",
+  "opens": "April",
+  "opensMD": "04-01",
+  "meta": "California, Colorado or Washington state · 11 months, about Oct 4, 2027–Sept 1, 2028",
+  "body": "A full-time AmeriCorps service year that places fellows with local public agencies and community groups.",
+  "warn": "",
+  "facts": [
+   [
+    "Who",
+    "US citizens, nationals or green card holders with at least a two-year degree. DACA recipients and people on visas aren't eligible"
+   ],
+   [
+    "Pay",
+    "A living allowance of $37,000 in 2026–27 (the 2027–28 amount comes in early 2027), plus an education award"
    ]
   ]
  }
